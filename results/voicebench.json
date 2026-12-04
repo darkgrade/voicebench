@@ -1,176 +1,222 @@
 {
-  "benchmark": "voicebench",
-  "date": "2026-11-21T01:14:59.520Z",
-  "engines": {
-    "crispasr": "unknown",
-    "harness": "bun 1.4.4",
-    "llamaServer": "version: 0.9.0-dev (build 12283, commit f3b407ca1)",
-    "python": {
-      "mlx": "not installed",
-      "mlx-audio": "not installed",
-      "qwen-asr": "not installed",
-      "silero-vad": "not installed",
-      "torch": "not installed",
-      "transformers": "not installed",
-      "transformers (Musci-ASR)": "not installed"
-    }
-  },
-  "hardware": {
-    "chip": "Apple M5 Max",
-    "cores": 18,
-    "macOS": "27.0.1 (26A434)",
-    "machine": "Mac17,14",
-    "memoryGigabytes": 36
-  },
+  "date": "2026-12-04T09:23:12.127Z",
   "input": {
-    "endOfUtteranceSeconds": 0.5,
     "script": "script/reading-script.md",
-    "scriptSha256": "6aefe06185dfbf3297652e026ad3f2b76e9d5d246067c05e5acc33fa08cc6980",
     "speakers": [
       {
-        "audioSeconds": 63.83,
-        "file": "speaker-01.wav",
         "id": "speaker-01",
+        "file": "speaker-01.wav",
+        "utterances": 20,
+        "audioSeconds": 63.83,
         "publishAudio": true,
-        "recordingSha256": "28d018ac138b4da48b37029ebf251ee8d5ca848af4910fdcee60eb419997dc34",
-        "utterances": 20
+        "recordingSha256": "28d018ac138b4da48b37029ebf251ee8d5ca848af4910fdcee60eb419997dc34"
       },
       {
-        "audioSeconds": 90.62,
-        "file": "speaker-02.wav",
         "id": "speaker-02",
+        "file": "speaker-02.wav",
+        "utterances": 20,
+        "audioSeconds": 90.62,
         "publishAudio": true,
-        "recordingSha256": "661c62a6f2858d6fff2caeabd3cd6ec10afb09b8200d0cf31c536d25a677c1f2",
-        "utterances": 20
+        "recordingSha256": "661c62a6f2858d6fff2caeabd3cd6ec10afb09b8200d0cf31c536d25a677c1f2"
       },
       {
-        "audioSeconds": 70.66,
-        "file": "speaker-03.wav",
         "id": "speaker-03",
+        "file": "speaker-03.wav",
+        "utterances": 20,
+        "audioSeconds": 70.66,
         "publishAudio": true,
-        "recordingSha256": "8afcf989a55cdcf400220c67e64cdb49b2390eecfdbcec22dc2e04b05696431a",
-        "utterances": 20
+        "recordingSha256": "8afcf989a55cdcf400220c67e64cdb49b2390eecfdbcec22dc2e04b05696431a"
       },
       {
-        "audioSeconds": 82.96,
-        "file": "speaker-04.wav",
         "id": "speaker-04",
+        "file": "speaker-04.wav",
+        "utterances": 21,
+        "audioSeconds": 82.96,
         "publishAudio": true,
-        "recordingSha256": "a965aea97fe3ad6a3346aa766b003286d893eecb2f022d19efeb5d019881eb41",
-        "utterances": 21
+        "recordingSha256": "a965aea97fe3ad6a3346aa766b003286d893eecb2f022d19efeb5d019881eb41"
       },
       {
-        "audioSeconds": 65.19,
-        "file": "speaker-05.wav",
         "id": "speaker-05",
+        "file": "speaker-05.wav",
+        "utterances": 20,
+        "audioSeconds": 65.19,
         "publishAudio": true,
-        "recordingSha256": "efdee08d87c9e65ee3b4f58ef877899100f43ed7041c9ec49eed925073f23132",
-        "utterances": 20
+        "recordingSha256": "efdee08d87c9e65ee3b4f58ef877899100f43ed7041c9ec49eed925073f23132"
       },
       {
-        "audioSeconds": 76.03,
-        "file": "speaker-06.wav",
         "id": "speaker-06",
+        "file": "speaker-06.wav",
+        "utterances": 20,
+        "audioSeconds": 76.03,
         "publishAudio": true,
-        "recordingSha256": "f94a1c9fa0a978af9627a94c49517edd8e505a503e945b4650013fc491a9e3e4",
-        "utterances": 20
+        "recordingSha256": "f94a1c9fa0a978af9627a94c49517edd8e505a503e945b4650013fc491a9e3e4"
       },
       {
-        "audioSeconds": 56.54,
-        "file": "speaker-07.wav",
         "id": "speaker-07",
+        "file": "speaker-07.wav",
+        "utterances": 17,
+        "audioSeconds": 56.54,
         "publishAudio": true,
-        "recordingSha256": "648472da4294d6f933f7a32f2b10875bafbf8abd577e46ab6d57b5d6dea6947a",
-        "utterances": 17
+        "recordingSha256": "648472da4294d6f933f7a32f2b10875bafbf8abd577e46ab6d57b5d6dea6947a"
       },
       {
-        "audioSeconds": 83.61,
-        "file": "speaker-08.wav",
         "id": "speaker-08",
+        "file": "speaker-08.wav",
+        "utterances": 20,
+        "audioSeconds": 83.61,
         "publishAudio": true,
-        "recordingSha256": "13e975059a17a7d8e5bb3395a37b835f714f76d3a83ca4ba3eb134d99c1ee7ac",
-        "utterances": 20
+        "recordingSha256": "13e975059a17a7d8e5bb3395a37b835f714f76d3a83ca4ba3eb134d99c1ee7ac"
       },
       {
-        "audioSeconds": 66.05,
-        "file": "speaker-09.wav",
         "id": "speaker-09",
+        "file": "speaker-09.wav",
+        "utterances": 19,
+        "audioSeconds": 66.05,
         "publishAudio": true,
-        "recordingSha256": "60aecbc38f75730efadfa87e01aa8450baa88c236ab82a88b90ed3c642b4ecf0",
-        "utterances": 19
+        "recordingSha256": "60aecbc38f75730efadfa87e01aa8450baa88c236ab82a88b90ed3c642b4ecf0"
       },
       {
-        "audioSeconds": 85.76,
-        "file": "speaker-10.wav",
         "id": "speaker-10",
+        "file": "speaker-10.wav",
+        "utterances": 20,
+        "audioSeconds": 85.76,
         "publishAudio": true,
-        "recordingSha256": "a0bfcb4eb50f553caf101a51a6f9e34cbb117cca97b09da84e5f733a3549fec0",
-        "utterances": 20
+        "recordingSha256": "a0bfcb4eb50f553caf101a51a6f9e34cbb117cca97b09da84e5f733a3549fec0"
       },
       {
-        "audioSeconds": 80.43,
-        "file": "speaker-11.wav",
         "id": "speaker-11",
+        "file": "speaker-11.wav",
+        "utterances": 20,
+        "audioSeconds": 80.43,
         "publishAudio": true,
-        "recordingSha256": "8ddc7f2d215c5af610792fd24ee1c233cc531b095c3d0f13cf6b4d1038486e33",
-        "utterances": 20
+        "recordingSha256": "8ddc7f2d215c5af610792fd24ee1c233cc531b095c3d0f13cf6b4d1038486e33"
       },
       {
-        "audioSeconds": 78.42,
-        "file": "speaker-12.wav",
         "id": "speaker-12",
+        "file": "speaker-12.wav",
+        "utterances": 20,
+        "audioSeconds": 78.42,
         "publishAudio": true,
-        "recordingSha256": "500ba9be96b65312944c43d45cd8e65aa4166aaaf65d0c182ec4075d095e0ad3",
-        "utterances": 20
+        "recordingSha256": "500ba9be96b65312944c43d45cd8e65aa4166aaaf65d0c182ec4075d095e0ad3"
       },
       {
-        "audioSeconds": 77.85,
-        "file": "speaker-13.wav",
         "id": "speaker-13",
+        "file": "speaker-13.wav",
+        "utterances": 20,
+        "audioSeconds": 77.85,
         "publishAudio": true,
-        "recordingSha256": "5868e5dcccd338c3decfb0b8a4b59216380c0e6b8e1bf89ce781ce538b14d7ea",
-        "utterances": 20
+        "recordingSha256": "5868e5dcccd338c3decfb0b8a4b59216380c0e6b8e1bf89ce781ce538b14d7ea"
       },
       {
-        "audioSeconds": 83.2,
-        "file": "speaker-14.wav",
         "id": "speaker-14",
+        "file": "speaker-14.wav",
+        "utterances": 20,
+        "audioSeconds": 83.2,
         "publishAudio": true,
-        "recordingSha256": "77e447b294f875692ea83768481895a015cdc0f49759dad352b6c9b9d2cdfbdb",
-        "utterances": 20
+        "recordingSha256": "77e447b294f875692ea83768481895a015cdc0f49759dad352b6c9b9d2cdfbdb"
       },
       {
-        "audioSeconds": 70.4,
-        "file": "speaker-15.wav",
         "id": "speaker-15",
+        "file": "speaker-15.wav",
+        "utterances": 20,
+        "audioSeconds": 70.4,
         "publishAudio": true,
-        "recordingSha256": "fe7e482c7d34e3967040444680416016c75ff2d62e3733f649ce6f4c41846b59",
-        "utterances": 20
+        "recordingSha256": "fe7e482c7d34e3967040444680416016c75ff2d62e3733f649ce6f4c41846b59"
       },
       {
-        "audioSeconds": 126.21,
-        "file": "speaker-16.wav",
         "id": "speaker-16",
+        "file": "speaker-16.wav",
+        "utterances": 22,
+        "audioSeconds": 126.21,
         "publishAudio": true,
-        "recordingSha256": "bbe5071e5282cddfbc5d886a47c47b0519491883fb99604236a567c0195e209d",
-        "utterances": 22
+        "recordingSha256": "bbe5071e5282cddfbc5d886a47c47b0519491883fb99604236a567c0195e209d"
       }
     ],
-    "utteranceDetector": "silero-vad 6.2.1"
+    "scriptSha256": "6aefe06185dfbf3297652e026ad3f2b76e9d5d246067c05e5acc33fa08cc6980",
+    "utteranceDetector": "silero-vad 6.2.1",
+    "endOfUtteranceSeconds": 0.5
   },
   "method": {
-    "accuracy": "Word and character error rate against the script, pooled over every speaker. Both sides are lower-cased, punctuation removed, contractions expanded, numbers written as digits and British spellings made American. Output markup (Qwen3-ASR language tags, VibeVoice speaker labels) is removed first. Speakers' own slips count against every model alike.",
-    "isolation": "One model at a time. The run refuses to start a model while any other engine process is alive, and confirms the model's server has exited before the next starts.",
-    "latencyTarget": "1000 ms from the end of an utterance to its final text.",
     "runs": "One pass per model per recording.",
     "score": "A 0–100 score from fixed scales, so it doesn't change when other models are added: accuracy (60%: 15% word errors scores 0, 2% scores 100), typical wait (25%: 1.5 s scores 0, 50 ms scores 100) and slow wait, the slowest 1 in 10 (15%: 3 s scores 0, 150 ms scores 100), each on a log scale so every halving counts the same.",
+    "accuracy": "Word and character error rate against the script, pooled over every speaker. Both sides are lower-cased, punctuation removed, contractions expanded, numbers written as digits and British spellings made American. Output markup (Qwen3-ASR language tags, VibeVoice speaker labels) is removed first. Speakers' own slips count against every model alike.",
     "settings": "Each engine with its defaults, except thinking: models on llama-server run with thinking off (--reasoning off), the same as in Toolbench. The only other arguments are the model files and a port. CrispASR also gets --auto-download, so it may fetch helper files its defaults use; CrispASR and the Python runner have no thinking to turn off.",
+    "isolation": "One model at a time. The run refuses to start a model while any other engine process is alive, and confirms the model's server has exited before the next starts.",
+    "latencyTarget": "1000 ms from the end of an utterance to its final text.",
     "streamingModels": "Each recording played into /v1/realtime at real speed in 80 ms blocks; an utterance's words are those arriving before the next utterance starts (at most 5 s after it ends); latency is from its end to its last word.",
     "wholeUtteranceModels": "Each utterance sent alone to POST /v1/audio/transcriptions as soon as it ends; latency is the request time. One utterance is sent untimed first to warm the model up."
   },
+  "engines": {
+    "python": {
+      "mlx": "not installed",
+      "torch": "not installed",
+      "qwen-asr": "not installed",
+      "mlx-audio": "not installed",
+      "silero-vad": "not installed",
+      "transformers": "not installed",
+      "transformers (Musci-ASR)": "not installed"
+    },
+    "harness": "bun 1.4.5",
+    "crispasr": "unknown",
+    "llamaServer": "version: 0.9.0-dev (build 12283, commit f3b407ca1)"
+  },
   "version": 1,
+  "hardware": {
+    "chip": "Apple M5 Ultra",
+    "cores": 36,
+    "macOS": "27.2.1 (26B131)",
+    "machine": "Mac17,15",
+    "memoryGigabytes": 512
+  },
+  "benchmark": "voicebench",
   "models": [
     {
+      "id": "bark-3.0-plus",
+      "mode": "whole utterance",
+      "name": "Underdog Bark 3.0 Plus",
+      "files": [
+        {
+          "name": "model.bark",
+          "bytes": 179524845,
+          "sha256": "fdd9f1052e4fdead07d71e8cd2138813eb0c209fd6ff8b1b6f47737e1e501857"
+        }
+      ],
+      "maker": "Conway Research",
+      "score": 100,
+      "engine": "python",
+      "errors": {
+        "deletions": 5,
+        "insertions": 16,
+        "substitutions": 15,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0-Plus",
+      "licence": "CC-BY-NC-4.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.3% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.03 s typical wait",
+          "area": "Typical wait",
+          "score": 100,
+          "points": 25,
+          "weight": 25
+        },
+        {
+          "why": "0.04 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 100,
+          "points": 15,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0,
@@ -189,70 +235,70 @@
         "speaker-15": 0,
         "speaker-16": 0.0291
       },
-      "characterErrorRate": 0.0087,
-      "coverage": 100,
-      "engine": "python",
-      "errors": {
-        "deletions": 5,
-        "insertions": 16,
-        "referenceWords": 2752,
-        "substitutions": 15
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 179524845,
-          "name": "model.bark",
-          "sha256": "fdd9f1052e4fdead07d71e8cd2138813eb0c209fd6ff8b1b6f47737e1e501857"
-        }
-      ],
-      "id": "bark-3.0-plus",
-      "latencyMaxMs": 86,
-      "latencyMedianMs": 31,
-      "latencyP90Ms": 51,
-      "licence": "CC-BY-NC-4.0",
-      "loadSeconds": 2,
-      "maker": "Conway Research",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Underdog Bark 3.0 Plus",
-      "peakMemoryGigabytes": 1.7,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.3% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 25,
-          "score": 100,
-          "weight": 25,
-          "why": "0.03 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 15,
-          "score": 100,
-          "weight": 15,
-          "why": "0.05 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 100,
-      "sizeGigabytes": 0.18,
-      "source": "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0-Plus",
       "strengths": [
         "1.3% word errors",
         "0.03 s typical wait"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
+      "loadSeconds": 38.1,
+      "latencyMaxMs": 459,
+      "latencyP90Ms": 39,
       "withinTarget": 1,
-      "wordErrorRate": 0.0131
+      "sizeGigabytes": 0.18,
+      "wordErrorRate": 0.0131,
+      "latencyMedianMs": 25,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0087,
+      "peakMemoryGigabytes": 1.62,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "bark-3.0-pro",
+      "mode": "whole utterance",
+      "name": "Underdog Bark 3.0 Pro",
+      "files": [
+        {
+          "name": "model.safetensors",
+          "bytes": 1254196636,
+          "sha256": "6f84b33e63ebd1851e910e8b2fe299d29f5e0efc6f57e84d92d2f79af464e0e5"
+        }
+      ],
+      "maker": "Conway Research",
+      "score": 100,
+      "engine": "python",
+      "errors": {
+        "deletions": 4,
+        "insertions": 18,
+        "substitutions": 12,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0-Pro",
+      "licence": "CC-BY-NC-4.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.2% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.04 s typical wait",
+          "area": "Typical wait",
+          "score": 100,
+          "points": 25,
+          "weight": 25
+        },
+        {
+          "why": "0.08 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 100,
+          "points": 15,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0,
@@ -262,7 +308,7 @@
         "speaker-06": 0.0058,
         "speaker-07": 0.0291,
         "speaker-08": 0.0233,
-        "speaker-09": 0.0058,
+        "speaker-09": 0,
         "speaker-10": 0.0291,
         "speaker-11": 0.0349,
         "speaker-12": 0,
@@ -271,318 +317,75 @@
         "speaker-15": 0,
         "speaker-16": 0.0349
       },
-      "characterErrorRate": 0.0081,
-      "coverage": 100,
-      "engine": "python",
-      "errors": {
-        "deletions": 4,
-        "insertions": 18,
-        "referenceWords": 2752,
-        "substitutions": 13
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 1254196636,
-          "name": "model.safetensors",
-          "sha256": "6f84b33e63ebd1851e910e8b2fe299d29f5e0efc6f57e84d92d2f79af464e0e5"
-        }
-      ],
-      "id": "bark-3.0-pro",
-      "latencyMaxMs": 104,
-      "latencyMedianMs": 38,
-      "latencyP90Ms": 69,
-      "licence": "CC-BY-NC-4.0",
-      "loadSeconds": 4,
-      "maker": "Conway Research",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Underdog Bark 3.0 Pro",
-      "peakMemoryGigabytes": 2.68,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.3% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 25,
-          "score": 100,
-          "weight": 25,
-          "why": "0.04 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 15,
-          "score": 100,
-          "weight": 15,
-          "why": "0.07 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 100,
-      "sizeGigabytes": 1.25,
-      "source": "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0-Pro",
       "strengths": [
-        "1.3% word errors",
+        "1.2% word errors",
         "0.04 s typical wait"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
-      "withinTarget": 1,
-      "wordErrorRate": 0.0127
+      "loadSeconds": 42.3,
+      "latencyMaxMs": 1232,
+      "latencyP90Ms": 82,
+      "withinTarget": 0.997,
+      "sizeGigabytes": 1.25,
+      "wordErrorRate": 0.0124,
+      "latencyMedianMs": 41,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0079,
+      "peakMemoryGigabytes": 2.6,
+      "utterancesWithoutText": 0
     },
     {
-      "bySpeaker": {
-        "speaker-01": 0.0058,
-        "speaker-02": 0,
-        "speaker-03": 0.0116,
-        "speaker-04": 0.0058,
-        "speaker-05": 0.0058,
-        "speaker-06": 0,
-        "speaker-07": 0.0407,
-        "speaker-08": 0.0058,
-        "speaker-09": 0.0233,
-        "speaker-10": 0.0116,
-        "speaker-11": 0.0407,
-        "speaker-12": 0,
-        "speaker-13": 0,
-        "speaker-14": 0.0116,
-        "speaker-15": 0.0291,
-        "speaker-16": 0.0291
-      },
-      "characterErrorRate": 0.0088,
-      "coverage": 100,
-      "engine": "llama-server",
-      "errors": {
-        "deletions": 8,
-        "insertions": 11,
-        "referenceWords": 2752,
-        "substitutions": 19
-      },
-      "failedUtterances": 0,
+      "id": "lfm2.5-audio-1.5b",
+      "mode": "whole utterance",
+      "name": "LFM2.5-Audio 1.5B",
       "files": [
         {
-          "bytes": 1246253280,
           "name": "LFM2.5-Audio-1.5B-Q8_0.gguf",
+          "bytes": 1246253280,
           "sha256": "fce1362831bad25de69a9a83d5016adf64e9a83bb5f9f97c092256ba8236f7d0"
         },
         {
-          "bytes": 293443936,
           "name": "mmproj-LFM2.5-Audio-1.5B-Q8_0.gguf",
+          "bytes": 293443936,
           "sha256": "8f943619aa95cfb6218347ffd97edc4c485e76b6a839c899a4d9617db1939c67"
         }
       ],
-      "id": "lfm2.5-audio-1.5b",
-      "latencyMaxMs": 184,
-      "latencyMedianMs": 67,
-      "latencyP90Ms": 132,
-      "licence": "LFM Open",
-      "loadSeconds": 0.9,
       "maker": "Liquid AI",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "LFM2.5-Audio 1.5B",
-      "peakMemoryGigabytes": 2.07,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.4% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 22.8,
-          "score": 91,
-          "weight": 25,
-          "why": "0.07 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 15,
-          "score": 100,
-          "weight": 15,
-          "why": "0.13 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 98,
-      "sizeGigabytes": 1.54,
+      "score": 99,
+      "engine": "llama-server",
+      "errors": {
+        "deletions": 7,
+        "insertions": 11,
+        "substitutions": 14,
+        "referenceWords": 2752
+      },
       "source": "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B-GGUF",
-      "strengths": [
-        "1.4% word errors"
-      ],
-      "utterancesWithoutText": 0,
-      "weaknesses": [],
-      "withinTarget": 1,
-      "wordErrorRate": 0.0138
-    },
-    {
-      "bySpeaker": {
-        "speaker-01": 0.0058,
-        "speaker-02": 0,
-        "speaker-03": 0.0058,
-        "speaker-04": 0.0058,
-        "speaker-05": 0.0058,
-        "speaker-06": 0,
-        "speaker-07": 0.0291,
-        "speaker-08": 0.0233,
-        "speaker-09": 0,
-        "speaker-10": 0.0407,
-        "speaker-11": 0.0349,
-        "speaker-12": 0,
-        "speaker-13": 0,
-        "speaker-14": 0.0116,
-        "speaker-15": 0,
-        "speaker-16": 0.0291
-      },
-      "characterErrorRate": 0.008,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 6,
-        "insertions": 16,
-        "referenceWords": 2752,
-        "substitutions": 11
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 417894912,
-          "name": "parakeet-tdt-0.6b-v3-q4_k.gguf",
-          "sha256": "addef407ab841eef45739e78920fd8c00e63f78eaa823c490e600e0ab58080a1"
-        }
-      ],
-      "id": "parakeet-tdt-0.6b-v3",
-      "latencyMaxMs": 92,
-      "latencyMedianMs": 63,
-      "latencyP90Ms": 77,
-      "licence": "CC-BY-4.0",
-      "loadSeconds": 0.3,
-      "maker": "NVIDIA",
+      "licence": "LFM Open",
       "missing": [],
-      "mode": "whole utterance",
-      "name": "Parakeet TDT 0.6B v3",
-      "peakMemoryGigabytes": 0.69,
       "reasons": [
         {
+          "why": "1.2% word errors",
           "area": "Accuracy",
+          "score": 100,
           "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.2% word errors"
+          "weight": 60
         },
         {
+          "why": "0.06 s typical wait",
           "area": "Typical wait",
-          "points": 23.3,
-          "score": 93,
-          "weight": 25,
-          "why": "0.06 s typical wait"
+          "score": 97,
+          "points": 24.3,
+          "weight": 25
         },
         {
+          "why": "0.10 s for the slowest 1 in 10",
           "area": "Slow wait",
-          "points": 15,
           "score": 100,
-          "weight": 15,
-          "why": "0.08 s for the slowest 1 in 10"
+          "points": 15,
+          "weight": 15
         }
       ],
-      "score": 98,
-      "sizeGigabytes": 0.42,
-      "source": "https://huggingface.co/cstr/parakeet-tdt-0.6b-v3-GGUF/resolve/main/parakeet-tdt-0.6b-v3-q4_k.gguf",
-      "strengths": [
-        "1.2% word errors"
-      ],
-      "utterancesWithoutText": 0,
-      "weaknesses": [],
-      "withinTarget": 1,
-      "wordErrorRate": 0.012
-    },
-    {
-      "bySpeaker": {
-        "speaker-01": 0.0058,
-        "speaker-02": 0,
-        "speaker-03": 0.0058,
-        "speaker-04": 0.0116,
-        "speaker-05": 0.0058,
-        "speaker-06": 0.0058,
-        "speaker-07": 0.0407,
-        "speaker-08": 0.0233,
-        "speaker-09": 0.0116,
-        "speaker-10": 0.0349,
-        "speaker-11": 0.0291,
-        "speaker-12": 0.0058,
-        "speaker-13": 0,
-        "speaker-14": 0.0174,
-        "speaker-15": 0.0116,
-        "speaker-16": 0.0291
-      },
-      "characterErrorRate": 0.0095,
       "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 9,
-        "insertions": 16,
-        "referenceWords": 2752,
-        "substitutions": 16
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 674342560,
-          "name": "phonon2-q8_0.gguf",
-          "sha256": "a8c4a874195b83604ceb5d87c0e9b5ddf641ef1d5ec2d8e1ca2a040d25b2563a"
-        }
-      ],
-      "id": "phonon-2",
-      "latencyMaxMs": 98,
-      "latencyMedianMs": 63,
-      "latencyP90Ms": 78,
-      "licence": "CC-BY-4.0 (GGUF) / Apache-2.0 (package)",
-      "loadSeconds": 0.5,
-      "maker": "Fermion Research",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Phonon-2",
-      "peakMemoryGigabytes": 0.96,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.5% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 23.3,
-          "score": 93,
-          "weight": 25,
-          "why": "0.06 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 15,
-          "score": 100,
-          "weight": 15,
-          "why": "0.08 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 98,
-      "sizeGigabytes": 0.67,
-      "source": "https://huggingface.co/cstr/phonon2-GGUF/resolve/main/phonon2-q8_0.gguf",
-      "strengths": [
-        "1.5% word errors"
-      ],
-      "utterancesWithoutText": 0,
-      "weaknesses": [],
-      "withinTarget": 1,
-      "wordErrorRate": 0.0149
-    },
-    {
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0,
@@ -591,79 +394,84 @@
         "speaker-05": 0.0058,
         "speaker-06": 0,
         "speaker-07": 0.0233,
-        "speaker-08": 0.0116,
-        "speaker-09": 0,
-        "speaker-10": 0.0407,
-        "speaker-11": 0.0349,
-        "speaker-12": 0.0058,
+        "speaker-08": 0,
+        "speaker-09": 0.0233,
+        "speaker-10": 0,
+        "speaker-11": 0.0465,
+        "speaker-12": 0,
         "speaker-13": 0,
-        "speaker-14": 0.0116,
-        "speaker-15": 0,
-        "speaker-16": 0.0291
+        "speaker-14": 0.0058,
+        "speaker-15": 0.0291,
+        "speaker-16": 0.0349
       },
-      "characterErrorRate": 0.0076,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 4,
-        "insertions": 16,
-        "referenceWords": 2752,
-        "substitutions": 11
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 402226496,
-          "name": "parakeet-ultra-q4_k.gguf",
-          "sha256": "09bb4a91da4c14f158ad01829b9bb3d81eedc85156d884e9a9c483dfe09238c6"
-        }
-      ],
-      "id": "parakeet-ultra",
-      "latencyMaxMs": 92,
-      "latencyMedianMs": 63,
-      "latencyP90Ms": 78,
-      "licence": "CC-BY-4.0",
-      "loadSeconds": 0.3,
-      "maker": "moondream",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "parakeet-ultra",
-      "peakMemoryGigabytes": 0.66,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.1% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 23.3,
-          "score": 93,
-          "weight": 25,
-          "why": "0.06 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 15,
-          "score": 100,
-          "weight": 15,
-          "why": "0.08 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 98,
-      "sizeGigabytes": 0.4,
-      "source": "https://huggingface.co/cstr/parakeet-ultra-GGUF/resolve/main/parakeet-ultra-q4_k.gguf",
       "strengths": [
-        "1.1% word errors"
+        "1.2% word errors"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
+      "loadSeconds": 1.2,
+      "latencyMaxMs": 208,
+      "latencyP90Ms": 101,
       "withinTarget": 1,
-      "wordErrorRate": 0.0113
+      "sizeGigabytes": 1.54,
+      "wordErrorRate": 0.0116,
+      "latencyMedianMs": 55,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0076,
+      "peakMemoryGigabytes": 2.22,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "qwen3-asr-0.6b",
+      "mode": "whole utterance",
+      "name": "Qwen3-ASR 0.6B",
+      "files": [
+        {
+          "name": "Qwen3-ASR-0.6B-Q8_0.gguf",
+          "bytes": 804749248,
+          "sha256": "bca259818b50ca7c4c05e9bdb35a5dc04fa039653a6d6f3f0f331f96f6aa1971"
+        },
+        {
+          "name": "mmproj-Qwen3-ASR-0.6B-Q8_0.gguf",
+          "bytes": 214392480,
+          "sha256": "41a342b5e4c514e968cb756de6cd1b7be39eff43c44c57a2ef5fc6522e36603d"
+        }
+      ],
+      "maker": "Qwen",
+      "score": 98,
+      "engine": "llama-server",
+      "errors": {
+        "deletions": 6,
+        "insertions": 13,
+        "substitutions": 9,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/ggml-org/Qwen3-ASR-0.6B-GGUF",
+      "licence": "Apache-2.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.0% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.07 s typical wait",
+          "area": "Typical wait",
+          "score": 91,
+          "points": 22.6,
+          "weight": 25
+        },
+        {
+          "why": "0.13 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 100,
+          "points": 15,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0,
@@ -682,74 +490,312 @@
         "speaker-15": 0.0116,
         "speaker-16": 0.0233
       },
-      "characterErrorRate": 0.0071,
-      "coverage": 100,
-      "engine": "llama-server",
-      "errors": {
-        "deletions": 6,
-        "insertions": 13,
-        "referenceWords": 2752,
-        "substitutions": 9
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 804749248,
-          "name": "Qwen3-ASR-0.6B-Q8_0.gguf",
-          "sha256": "bca259818b50ca7c4c05e9bdb35a5dc04fa039653a6d6f3f0f331f96f6aa1971"
-        },
-        {
-          "bytes": 214392480,
-          "name": "mmproj-Qwen3-ASR-0.6B-Q8_0.gguf",
-          "sha256": "41a342b5e4c514e968cb756de6cd1b7be39eff43c44c57a2ef5fc6522e36603d"
-        }
-      ],
-      "id": "qwen3-asr-0.6b",
-      "latencyMaxMs": 218,
-      "latencyMedianMs": 79,
-      "latencyP90Ms": 154,
-      "licence": "Apache-2.0",
-      "loadSeconds": 1.1,
-      "maker": "Qwen",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Qwen3-ASR 0.6B",
-      "peakMemoryGigabytes": 7.58,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.0% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 21.6,
-          "score": 87,
-          "weight": 25,
-          "why": "0.08 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 14.9,
-          "score": 99,
-          "weight": 15,
-          "why": "0.15 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 97,
-      "sizeGigabytes": 1.02,
-      "source": "https://huggingface.co/ggml-org/Qwen3-ASR-0.6B-GGUF",
       "strengths": [
         "1.0% word errors"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
+      "loadSeconds": 1.3,
+      "latencyMaxMs": 189,
+      "latencyP90Ms": 128,
       "withinTarget": 1,
-      "wordErrorRate": 0.0102
+      "sizeGigabytes": 1.02,
+      "wordErrorRate": 0.0102,
+      "latencyMedianMs": 69,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0071,
+      "peakMemoryGigabytes": 7.73,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "parakeet-tdt-0.6b-v3",
+      "mode": "whole utterance",
+      "name": "Parakeet TDT 0.6B v3",
+      "files": [
+        {
+          "name": "parakeet-tdt-0.6b-v3-q4_k.gguf",
+          "bytes": 417894912,
+          "sha256": "addef407ab841eef45739e78920fd8c00e63f78eaa823c490e600e0ab58080a1"
+        }
+      ],
+      "maker": "NVIDIA",
+      "score": 97,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 6,
+        "insertions": 16,
+        "substitutions": 11,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/parakeet-tdt-0.6b-v3-GGUF/resolve/main/parakeet-tdt-0.6b-v3-q4_k.gguf",
+      "licence": "CC-BY-4.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.2% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.08 s typical wait",
+          "area": "Typical wait",
+          "score": 87,
+          "points": 21.8,
+          "weight": 25
+        },
+        {
+          "why": "0.09 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 100,
+          "points": 15,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
+      "bySpeaker": {
+        "speaker-01": 0.0058,
+        "speaker-02": 0,
+        "speaker-03": 0.0058,
+        "speaker-04": 0.0058,
+        "speaker-05": 0.0058,
+        "speaker-06": 0,
+        "speaker-07": 0.0291,
+        "speaker-08": 0.0233,
+        "speaker-09": 0,
+        "speaker-10": 0.0407,
+        "speaker-11": 0.0349,
+        "speaker-12": 0,
+        "speaker-13": 0,
+        "speaker-14": 0.0116,
+        "speaker-15": 0,
+        "speaker-16": 0.0291
+      },
+      "strengths": [
+        "1.2% word errors"
+      ],
+      "weaknesses": [],
+      "loadSeconds": 0.5,
+      "latencyMaxMs": 109,
+      "latencyP90Ms": 93,
+      "withinTarget": 1,
+      "sizeGigabytes": 0.42,
+      "wordErrorRate": 0.012,
+      "latencyMedianMs": 77,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.008,
+      "peakMemoryGigabytes": 0.84,
+      "utterancesWithoutText": 0
+    },
+    {
+      "id": "phonon-2",
+      "mode": "whole utterance",
+      "name": "Phonon-2",
+      "files": [
+        {
+          "name": "phonon2-q8_0.gguf",
+          "bytes": 674342560,
+          "sha256": "a8c4a874195b83604ceb5d87c0e9b5ddf641ef1d5ec2d8e1ca2a040d25b2563a"
+        }
+      ],
+      "maker": "Fermion Research",
+      "score": 97,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 9,
+        "insertions": 16,
+        "substitutions": 16,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/phonon2-GGUF/resolve/main/phonon2-q8_0.gguf",
+      "licence": "CC-BY-4.0 (GGUF) / Apache-2.0 (package)",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.5% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.08 s typical wait",
+          "area": "Typical wait",
+          "score": 87,
+          "points": 21.7,
+          "weight": 25
+        },
+        {
+          "why": "0.10 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 100,
+          "points": 15,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
+      "bySpeaker": {
+        "speaker-01": 0.0058,
+        "speaker-02": 0,
+        "speaker-03": 0.0058,
+        "speaker-04": 0.0116,
+        "speaker-05": 0.0058,
+        "speaker-06": 0.0058,
+        "speaker-07": 0.0407,
+        "speaker-08": 0.0233,
+        "speaker-09": 0.0116,
+        "speaker-10": 0.0349,
+        "speaker-11": 0.0291,
+        "speaker-12": 0.0058,
+        "speaker-13": 0,
+        "speaker-14": 0.0174,
+        "speaker-15": 0.0116,
+        "speaker-16": 0.0291
+      },
+      "strengths": [
+        "1.5% word errors"
+      ],
+      "weaknesses": [],
+      "loadSeconds": 3.4,
+      "latencyMaxMs": 202,
+      "latencyP90Ms": 96,
+      "withinTarget": 1,
+      "sizeGigabytes": 0.67,
+      "wordErrorRate": 0.0149,
+      "latencyMedianMs": 78,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0095,
+      "peakMemoryGigabytes": 1.13,
+      "utterancesWithoutText": 0
+    },
+    {
+      "id": "parakeet-ultra",
+      "mode": "whole utterance",
+      "name": "parakeet-ultra",
+      "files": [
+        {
+          "name": "parakeet-ultra-q4_k.gguf",
+          "bytes": 402226496,
+          "sha256": "09bb4a91da4c14f158ad01829b9bb3d81eedc85156d884e9a9c483dfe09238c6"
+        }
+      ],
+      "maker": "moondream",
+      "score": 97,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 4,
+        "insertions": 16,
+        "substitutions": 11,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/parakeet-ultra-GGUF/resolve/main/parakeet-ultra-q4_k.gguf",
+      "licence": "CC-BY-4.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.1% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.08 s typical wait",
+          "area": "Typical wait",
+          "score": 87,
+          "points": 21.8,
+          "weight": 25
+        },
+        {
+          "why": "0.09 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 100,
+          "points": 15,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
+      "bySpeaker": {
+        "speaker-01": 0.0058,
+        "speaker-02": 0,
+        "speaker-03": 0.0058,
+        "speaker-04": 0.0058,
+        "speaker-05": 0.0058,
+        "speaker-06": 0,
+        "speaker-07": 0.0233,
+        "speaker-08": 0.0116,
+        "speaker-09": 0,
+        "speaker-10": 0.0407,
+        "speaker-11": 0.0349,
+        "speaker-12": 0.0058,
+        "speaker-13": 0,
+        "speaker-14": 0.0116,
+        "speaker-15": 0,
+        "speaker-16": 0.0291
+      },
+      "strengths": [
+        "1.1% word errors"
+      ],
+      "weaknesses": [],
+      "loadSeconds": 0.3,
+      "latencyMaxMs": 106,
+      "latencyP90Ms": 93,
+      "withinTarget": 1,
+      "sizeGigabytes": 0.4,
+      "wordErrorRate": 0.0113,
+      "latencyMedianMs": 77,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0076,
+      "peakMemoryGigabytes": 0.81,
+      "utterancesWithoutText": 0
+    },
+    {
+      "id": "parakeet-redux",
+      "mode": "whole utterance",
+      "name": "parakeet-redux (ternary encoder)",
+      "files": [
+        {
+          "name": "parakeet-redux-q4_k.gguf",
+          "bytes": 402226496,
+          "sha256": "c07c7a0c76aa573334df88afc3a0c3bed45f90a35f09c22979e811078be30e6d"
+        }
+      ],
+      "maker": "moondream",
+      "score": 95,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 6,
+        "insertions": 19,
+        "substitutions": 33,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/parakeet-redux-GGUF/resolve/main/parakeet-redux-q4_k.gguf",
+      "licence": "CC-BY-4.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "2.1% word errors",
+          "area": "Accuracy",
+          "score": 97,
+          "points": 58.4,
+          "weight": 60
+        },
+        {
+          "why": "0.08 s typical wait",
+          "area": "Typical wait",
+          "score": 87,
+          "points": 21.7,
+          "weight": 25
+        },
+        {
+          "why": "0.10 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 100,
+          "points": 15,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0.0174,
@@ -768,69 +814,69 @@
         "speaker-15": 0.0116,
         "speaker-16": 0.0407
       },
-      "characterErrorRate": 0.012,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 6,
-        "insertions": 19,
-        "referenceWords": 2752,
-        "substitutions": 33
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 402226496,
-          "name": "parakeet-redux-q4_k.gguf",
-          "sha256": "c07c7a0c76aa573334df88afc3a0c3bed45f90a35f09c22979e811078be30e6d"
-        }
-      ],
-      "id": "parakeet-redux",
-      "latencyMaxMs": 95,
-      "latencyMedianMs": 63,
-      "latencyP90Ms": 79,
-      "licence": "CC-BY-4.0",
-      "loadSeconds": 0.3,
-      "maker": "moondream",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "parakeet-redux (ternary encoder)",
-      "peakMemoryGigabytes": 0.66,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 58.4,
-          "score": 97,
-          "weight": 60,
-          "why": "2.1% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 23.3,
-          "score": 93,
-          "weight": 25,
-          "why": "0.06 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 15,
-          "score": 100,
-          "weight": 15,
-          "why": "0.08 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 96,
-      "sizeGigabytes": 0.4,
-      "source": "https://huggingface.co/cstr/parakeet-redux-GGUF/resolve/main/parakeet-redux-q4_k.gguf",
       "strengths": [
         "2.1% word errors"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
+      "loadSeconds": 0.3,
+      "latencyMaxMs": 110,
+      "latencyP90Ms": 95,
       "withinTarget": 1,
-      "wordErrorRate": 0.0211
+      "sizeGigabytes": 0.4,
+      "wordErrorRate": 0.0211,
+      "latencyMedianMs": 78,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.012,
+      "peakMemoryGigabytes": 0.81,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "cohere-transcribe",
+      "mode": "whole utterance",
+      "name": "Cohere Transcribe 03-2026",
+      "files": [
+        {
+          "name": "cohere-transcribe-q4_k.gguf",
+          "bytes": 1289178240,
+          "sha256": "116f4c4f7ff1b03997100d3a097e13fecd84350555b9979867b241cd6803e4f5"
+        }
+      ],
+      "maker": "Cohere",
+      "score": 95,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 4,
+        "insertions": 12,
+        "substitutions": 22,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/cohere-transcribe-03-2026-GGUF/resolve/main/cohere-transcribe-q4_k.gguf",
+      "licence": "Apache-2.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.4% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.10 s typical wait",
+          "area": "Typical wait",
+          "score": 81,
+          "points": 20.2,
+          "weight": 25
+        },
+        {
+          "why": "0.13 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 100,
+          "points": 15,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0.0233,
@@ -849,155 +895,160 @@
         "speaker-15": 0.0116,
         "speaker-16": 0.0407
       },
-      "characterErrorRate": 0.0077,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 4,
-        "insertions": 12,
-        "referenceWords": 2752,
-        "substitutions": 22
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 1289178240,
-          "name": "cohere-transcribe-q4_k.gguf",
-          "sha256": "116f4c4f7ff1b03997100d3a097e13fecd84350555b9979867b241cd6803e4f5"
-        }
-      ],
-      "id": "cohere-transcribe",
-      "latencyMaxMs": 133,
-      "latencyMedianMs": 86,
-      "latencyP90Ms": 117,
-      "licence": "Apache-2.0",
-      "loadSeconds": 0.6,
-      "maker": "Cohere",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Cohere Transcribe 03-2026",
-      "peakMemoryGigabytes": 1.38,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.4% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 21,
-          "score": 84,
-          "weight": 25,
-          "why": "0.09 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 15,
-          "score": 100,
-          "weight": 15,
-          "why": "0.12 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 96,
-      "sizeGigabytes": 1.29,
-      "source": "https://huggingface.co/cstr/cohere-transcribe-03-2026-GGUF/resolve/main/cohere-transcribe-q4_k.gguf",
       "strengths": [
         "1.4% word errors"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
+      "loadSeconds": 0.7,
+      "latencyMaxMs": 157,
+      "latencyP90Ms": 131,
       "withinTarget": 1,
-      "wordErrorRate": 0.0138
+      "sizeGigabytes": 1.29,
+      "wordErrorRate": 0.0138,
+      "latencyMedianMs": 96,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0077,
+      "peakMemoryGigabytes": 1.52,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "granite-speech-5.0-2b",
+      "mode": "whole utterance",
+      "name": "Granite Speech 5.0 2B",
+      "files": [
+        {
+          "name": "granite-speech-5.0-2b-Q8_0.gguf",
+          "bytes": 1956155104,
+          "sha256": "4972786fa455b71ee1f020e8ae1b147ca6cd2b1e5b0818048011d7f1da242790"
+        },
+        {
+          "name": "mmproj-model-f16.gguf",
+          "bytes": 1159354752,
+          "sha256": "c0d108e1a3cf345b22c411245fc2762319f1c6b6e56bb15bdffe748c9342ca7d"
+        }
+      ],
+      "maker": "IBM",
+      "score": 95,
+      "engine": "llama-server",
+      "errors": {
+        "deletions": 4,
+        "insertions": 10,
+        "substitutions": 10,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/ibm-granite/granite-speech-5.0-2b-GGUF",
+      "licence": "Apache-2.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "0.9% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.09 s typical wait",
+          "area": "Typical wait",
+          "score": 83,
+          "points": 20.8,
+          "weight": 25
+        },
+        {
+          "why": "0.19 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 93,
+          "points": 13.9,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
-        "speaker-01": 0,
+        "speaker-01": 0.0058,
         "speaker-02": 0.0116,
-        "speaker-03": 0.0058,
+        "speaker-03": 0,
         "speaker-04": 0.0058,
         "speaker-05": 0.0058,
-        "speaker-06": 0.0058,
+        "speaker-06": 0,
         "speaker-07": 0.0233,
         "speaker-08": 0.0058,
         "speaker-09": 0.0058,
         "speaker-10": 0.0058,
-        "speaker-11": 0,
+        "speaker-11": 0.0291,
         "speaker-12": 0.0058,
         "speaker-13": 0,
-        "speaker-14": 0.0116,
+        "speaker-14": 0.0058,
         "speaker-15": 0.0058,
         "speaker-16": 0.0233
       },
-      "characterErrorRate": 0.0044,
-      "coverage": 100,
-      "engine": "llama-server",
-      "errors": {
-        "deletions": 4,
-        "insertions": 5,
-        "referenceWords": 2752,
-        "substitutions": 12
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 1956155104,
-          "name": "granite-speech-5.0-2b-Q8_0.gguf",
-          "sha256": "4972786fa455b71ee1f020e8ae1b147ca6cd2b1e5b0818048011d7f1da242790"
-        },
-        {
-          "bytes": 1159354752,
-          "name": "mmproj-model-f16.gguf",
-          "sha256": "c0d108e1a3cf345b22c411245fc2762319f1c6b6e56bb15bdffe748c9342ca7d"
-        }
-      ],
-      "id": "granite-speech-5.0-2b",
-      "latencyMaxMs": 358,
-      "latencyMedianMs": 100,
-      "latencyP90Ms": 221,
-      "licence": "Apache-2.0",
-      "loadSeconds": 1.6,
-      "maker": "IBM",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Granite Speech 5.0 2B",
-      "peakMemoryGigabytes": 2.62,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "0.8% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 19.9,
-          "score": 80,
-          "weight": 25,
-          "why": "0.10 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 13.1,
-          "score": 87,
-          "weight": 15,
-          "why": "0.22 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 93,
-      "sizeGigabytes": 3.12,
-      "source": "https://huggingface.co/ibm-granite/granite-speech-5.0-2b-GGUF",
       "strengths": [
-        "0.8% word errors"
+        "0.9% word errors"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
+      "loadSeconds": 1.9,
+      "latencyMaxMs": 279,
+      "latencyP90Ms": 187,
       "withinTarget": 1,
-      "wordErrorRate": 0.0076
+      "sizeGigabytes": 3.12,
+      "wordErrorRate": 0.0087,
+      "latencyMedianMs": 89,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0056,
+      "peakMemoryGigabytes": 2.77,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "qwen3-asr-1.7b",
+      "mode": "whole utterance",
+      "name": "Qwen3-ASR 1.7B",
+      "files": [
+        {
+          "name": "Qwen3-ASR-1.7B-Q8_0.gguf",
+          "bytes": 2165034944,
+          "sha256": "58e22d0532d4eacaf034cfac17a6fed159f37c41390c710186783be439d1fc57"
+        },
+        {
+          "name": "mmproj-Qwen3-ASR-1.7B-Q8_0.gguf",
+          "bytes": 355709344,
+          "sha256": "46c1d533af3f354ceb37ce855dbceff7da7fa7cf1e6a523df3b13440bd164c0d"
+        }
+      ],
+      "maker": "Qwen",
+      "score": 95,
+      "engine": "llama-server",
+      "errors": {
+        "deletions": 5,
+        "insertions": 13,
+        "substitutions": 6,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/ggml-org/Qwen3-ASR-1.7B-GGUF",
+      "licence": "Apache-2.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "0.9% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.09 s typical wait",
+          "area": "Typical wait",
+          "score": 83,
+          "points": 20.8,
+          "weight": 25
+        },
+        {
+          "why": "0.17 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 96,
+          "points": 14.5,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0,
@@ -1016,236 +1067,69 @@
         "speaker-15": 0,
         "speaker-16": 0.0233
       },
-      "characterErrorRate": 0.0059,
-      "coverage": 100,
-      "engine": "llama-server",
-      "errors": {
-        "deletions": 5,
-        "insertions": 13,
-        "referenceWords": 2752,
-        "substitutions": 6
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 2165034944,
-          "name": "Qwen3-ASR-1.7B-Q8_0.gguf",
-          "sha256": "58e22d0532d4eacaf034cfac17a6fed159f37c41390c710186783be439d1fc57"
-        },
-        {
-          "bytes": 355709344,
-          "name": "mmproj-Qwen3-ASR-1.7B-Q8_0.gguf",
-          "sha256": "46c1d533af3f354ceb37ce855dbceff7da7fa7cf1e6a523df3b13440bd164c0d"
-        }
+      "strengths": [
+        "0.9% word errors"
       ],
-      "id": "qwen3-asr-1.7b",
-      "latencyMaxMs": 302,
-      "latencyMedianMs": 109,
-      "latencyP90Ms": 217,
-      "licence": "Apache-2.0",
-      "loadSeconds": 1.9,
-      "maker": "Qwen",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Qwen3-ASR 1.7B",
-      "peakMemoryGigabytes": 7.71,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "0.9% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 19.3,
-          "score": 77,
-          "weight": 25,
-          "why": "0.11 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 13.2,
-          "score": 88,
-          "weight": 15,
-          "why": "0.22 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 92,
+      "weaknesses": [],
+      "loadSeconds": 4.9,
+      "latencyMaxMs": 307,
+      "latencyP90Ms": 167,
+      "withinTarget": 1,
       "sizeGigabytes": 2.52,
-      "source": "https://huggingface.co/ggml-org/Qwen3-ASR-1.7B-GGUF",
-      "strengths": [
-        "0.9% word errors"
-      ],
-      "utterancesWithoutText": 0,
-      "weaknesses": [],
-      "withinTarget": 1,
-      "wordErrorRate": 0.0087
+      "wordErrorRate": 0.0087,
+      "latencyMedianMs": 88,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0059,
+      "peakMemoryGigabytes": 7.87,
+      "utterancesWithoutText": 0
     },
     {
-      "bySpeaker": {
-        "speaker-01": 0,
-        "speaker-02": 0,
-        "speaker-03": 0.0058,
-        "speaker-04": 0.0058,
-        "speaker-05": 0,
-        "speaker-06": 0,
-        "speaker-07": 0.0291,
-        "speaker-08": 0.0174,
-        "speaker-09": 0,
-        "speaker-10": 0.0291,
-        "speaker-11": 0.0291,
-        "speaker-12": 0,
-        "speaker-13": 0,
-        "speaker-14": 0.0058,
-        "speaker-15": 0,
-        "speaker-16": 0.0233
-      },
-      "characterErrorRate": 0.0062,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 5,
-        "insertions": 16,
-        "referenceWords": 2752,
-        "substitutions": 4
-      },
-      "failedUtterances": 0,
+      "id": "whisper-large-v3-turbo",
+      "mode": "whole utterance",
+      "name": "Whisper large-v3 turbo",
       "files": [
         {
-          "bytes": 2431386016,
-          "name": "higgs-stt-q4_k.gguf",
-          "sha256": "4435555c4995edcae244e88eff2197727a6623b4f24bc16399fda5c2f5db1812"
+          "name": "ggml-large-v3-turbo.bin",
+          "bytes": 1624555275,
+          "sha256": "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69"
         }
       ],
-      "id": "higgs-audio-v3-stt",
-      "latencyMaxMs": 352,
-      "latencyMedianMs": 116,
-      "latencyP90Ms": 283,
-      "licence": "Apache-2.0",
-      "loadSeconds": 1.3,
-      "maker": "Boson AI",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Higgs Audio v3 STT",
-      "peakMemoryGigabytes": 2.6,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "0.9% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 18.8,
-          "score": 75,
-          "weight": 25,
-          "why": "0.12 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 11.8,
-          "score": 79,
-          "weight": 15,
-          "why": "0.28 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 91,
-      "sizeGigabytes": 2.43,
-      "source": "https://huggingface.co/cstr/higgs-audio-v3-stt-GGUF/resolve/main/higgs-stt-q4_k.gguf",
-      "strengths": [
-        "0.9% word errors"
-      ],
-      "utterancesWithoutText": 0,
-      "weaknesses": [],
-      "withinTarget": 1,
-      "wordErrorRate": 0.0091
-    },
-    {
-      "bySpeaker": {
-        "speaker-01": 0,
-        "speaker-02": 0.0058,
-        "speaker-03": 0.0058,
-        "speaker-04": 0.0116,
-        "speaker-05": 0.0058,
-        "speaker-06": 0,
-        "speaker-07": 0.0291,
-        "speaker-08": 0.0233,
-        "speaker-09": 0,
-        "speaker-10": 0.0349,
-        "speaker-11": 0.0407,
-        "speaker-12": 0,
-        "speaker-13": 0,
-        "speaker-14": 0.0116,
-        "speaker-15": 0,
-        "speaker-16": 0.0349
-      },
-      "characterErrorRate": 0.0092,
-      "coverage": 100,
+      "maker": "OpenAI",
+      "score": 94,
       "engine": "crispasr",
       "errors": {
-        "deletions": 6,
-        "insertions": 19,
-        "referenceWords": 2752,
-        "substitutions": 10
+        "deletions": 7,
+        "insertions": 13,
+        "substitutions": 11,
+        "referenceWords": 2752
       },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 3671972192,
-          "name": "canary-qwen-2.5b-q4_k.gguf",
-          "sha256": "8f9e3a390b8a4b57dfc9df26a07ad5baaa1dba3ca928435120f2befac5574656"
-        }
-      ],
-      "id": "canary-qwen-2.5b",
-      "latencyMaxMs": 381,
-      "latencyMedianMs": 155,
-      "latencyP90Ms": 290,
-      "licence": "CC-BY-4.0",
-      "loadSeconds": 2,
-      "maker": "NVIDIA",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo.bin",
+      "licence": "MIT",
       "missing": [],
-      "mode": "whole utterance",
-      "name": "Canary-Qwen 2.5B",
-      "peakMemoryGigabytes": 3.97,
       "reasons": [
         {
+          "why": "1.1% word errors",
           "area": "Accuracy",
-          "points": 60,
           "score": 100,
-          "weight": 60,
-          "why": "1.3% word errors"
+          "points": 60,
+          "weight": 60
         },
         {
+          "why": "0.11 s typical wait",
           "area": "Typical wait",
-          "points": 16.7,
-          "score": 67,
-          "weight": 25,
-          "why": "0.15 s typical wait"
+          "score": 76,
+          "points": 18.9,
+          "weight": 25
         },
         {
+          "why": "0.14 s for the slowest 1 in 10",
           "area": "Slow wait",
-          "points": 11.7,
-          "score": 78,
-          "weight": 15,
-          "why": "0.29 s for the slowest 1 in 10"
+          "score": 100,
+          "points": 15,
+          "weight": 15
         }
       ],
-      "score": 88,
-      "sizeGigabytes": 3.67,
-      "source": "https://huggingface.co/cstr/canary-qwen-2.5b-GGUF/resolve/main/canary-qwen-2.5b-q4_k.gguf",
-      "strengths": [
-        "1.3% word errors"
-      ],
-      "utterancesWithoutText": 4,
-      "weaknesses": [],
-      "withinTarget": 1,
-      "wordErrorRate": 0.0127
-    },
-    {
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0.0058,
@@ -1264,69 +1148,144 @@
         "speaker-15": 0.0116,
         "speaker-16": 0.0349
       },
-      "characterErrorRate": 0.0071,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 7,
-        "insertions": 13,
-        "referenceWords": 2752,
-        "substitutions": 11
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 1624555275,
-          "name": "ggml-large-v3-turbo.bin",
-          "sha256": "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69"
-        }
-      ],
-      "id": "whisper-large-v3-turbo",
-      "latencyMaxMs": 293,
-      "latencyMedianMs": 231,
-      "latencyP90Ms": 258,
-      "licence": "MIT",
-      "loadSeconds": 0.5,
-      "maker": "OpenAI",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Whisper large-v3 turbo",
-      "peakMemoryGigabytes": 1.89,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.1% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 13.8,
-          "score": 55,
-          "weight": 25,
-          "why": "0.23 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 12.3,
-          "score": 82,
-          "weight": 15,
-          "why": "0.26 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 86,
-      "sizeGigabytes": 1.62,
-      "source": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo.bin",
       "strengths": [
         "1.1% word errors"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
+      "loadSeconds": 0.4,
+      "latencyMaxMs": 158,
+      "latencyP90Ms": 136,
       "withinTarget": 1,
-      "wordErrorRate": 0.0113
+      "sizeGigabytes": 1.62,
+      "wordErrorRate": 0.0113,
+      "latencyMedianMs": 114,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0071,
+      "peakMemoryGigabytes": 2.03,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "canary-qwen-2.5b",
+      "mode": "whole utterance",
+      "name": "Canary-Qwen 2.5B",
+      "files": [
+        {
+          "name": "canary-qwen-2.5b-q4_k.gguf",
+          "bytes": 3671972192,
+          "sha256": "8f9e3a390b8a4b57dfc9df26a07ad5baaa1dba3ca928435120f2befac5574656"
+        }
+      ],
+      "maker": "NVIDIA",
+      "score": 89,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 6,
+        "insertions": 19,
+        "substitutions": 10,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/canary-qwen-2.5b-GGUF/resolve/main/canary-qwen-2.5b-q4_k.gguf",
+      "licence": "CC-BY-4.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.3% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.15 s typical wait",
+          "area": "Typical wait",
+          "score": 67,
+          "points": 16.8,
+          "weight": 25
+        },
+        {
+          "why": "0.25 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 83,
+          "points": 12.4,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
+      "bySpeaker": {
+        "speaker-01": 0,
+        "speaker-02": 0.0058,
+        "speaker-03": 0.0058,
+        "speaker-04": 0.0116,
+        "speaker-05": 0.0058,
+        "speaker-06": 0,
+        "speaker-07": 0.0291,
+        "speaker-08": 0.0233,
+        "speaker-09": 0,
+        "speaker-10": 0.0349,
+        "speaker-11": 0.0407,
+        "speaker-12": 0,
+        "speaker-13": 0,
+        "speaker-14": 0.0116,
+        "speaker-15": 0,
+        "speaker-16": 0.0349
+      },
+      "strengths": [
+        "1.3% word errors"
+      ],
+      "weaknesses": [],
+      "loadSeconds": 2.3,
+      "latencyMaxMs": 345,
+      "latencyP90Ms": 251,
+      "withinTarget": 1,
+      "sizeGigabytes": 3.67,
+      "wordErrorRate": 0.0127,
+      "latencyMedianMs": 152,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0092,
+      "peakMemoryGigabytes": 4.12,
+      "utterancesWithoutText": 4
+    },
+    {
+      "id": "musci-asr",
+      "mode": "whole utterance",
+      "name": "Musci-ASR (Qwen3-ASR fine-tune)",
+      "files": [],
+      "maker": "Musci Research",
+      "score": 84,
+      "engine": "python",
+      "errors": {
+        "deletions": 6,
+        "insertions": 16,
+        "substitutions": 5,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/Musci-research/Musci-ASR-qwen-1019",
+      "licence": "Apache-2.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.0% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.19 s typical wait",
+          "area": "Typical wait",
+          "score": 61,
+          "points": 15.2,
+          "weight": 25
+        },
+        {
+          "why": "0.52 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 59,
+          "points": 8.8,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0,
         "speaker-02": 0,
@@ -1345,63 +1304,69 @@
         "speaker-15": 0,
         "speaker-16": 0.0233
       },
-      "characterErrorRate": 0.0069,
-      "coverage": 100,
-      "engine": "python",
-      "errors": {
-        "deletions": 6,
-        "insertions": 16,
-        "referenceWords": 2752,
-        "substitutions": 5
-      },
-      "failedUtterances": 0,
-      "files": [],
-      "id": "musci-asr",
-      "latencyMaxMs": 633,
-      "latencyMedianMs": 175,
-      "latencyP90Ms": 447,
-      "licence": "Apache-2.0",
-      "loadSeconds": 7.2,
-      "maker": "Musci Research",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Musci-ASR (Qwen3-ASR fine-tune)",
-      "peakMemoryGigabytes": 5.09,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.0% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 15.8,
-          "score": 63,
-          "weight": 25,
-          "why": "0.17 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 9.5,
-          "score": 64,
-          "weight": 15,
-          "why": "0.45 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 85,
-      "sizeGigabytes": 0,
-      "source": "https://huggingface.co/Musci-research/Musci-ASR-qwen-1019",
       "strengths": [
         "1.0% word errors"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
-      "withinTarget": 1,
-      "wordErrorRate": 0.0098
+      "loadSeconds": 42.4,
+      "latencyMaxMs": 1048,
+      "latencyP90Ms": 516,
+      "withinTarget": 0.997,
+      "sizeGigabytes": 0,
+      "wordErrorRate": 0.0098,
+      "latencyMedianMs": 189,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0069,
+      "peakMemoryGigabytes": 5.01,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "nemotron-3.5-asr-streaming",
+      "mode": "whole utterance",
+      "name": "Nemotron 3.5 ASR Streaming 0.6B",
+      "files": [
+        {
+          "name": "nemotron-3.5-asr-streaming-0.6b-f16.gguf",
+          "bytes": 1286368480,
+          "sha256": "14cbc98df495d8ab452c6a4ac367136d94ab5da55e73afaa96ba4f749dd95d09"
+        }
+      ],
+      "maker": "NVIDIA",
+      "score": 82,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 26,
+        "insertions": 14,
+        "substitutions": 33,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/nemotron-3.5-asr-streaming-GGUF/resolve/bbd95a9ca5fa0dfca3312a122dfc45a2b578b9c2/nemotron-3.5-asr-streaming-0.6b-f16.gguf",
+      "licence": "OpenMDW-1.1",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "2.7% word errors",
+          "area": "Accuracy",
+          "score": 86,
+          "points": 51.6,
+          "weight": 60
+        },
+        {
+          "why": "0.14 s typical wait",
+          "area": "Typical wait",
+          "score": 71,
+          "points": 17.7,
+          "weight": 25
+        },
+        {
+          "why": "0.26 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 82,
+          "points": 12.3,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0233,
         "speaker-02": 0.0058,
@@ -1420,69 +1385,74 @@
         "speaker-15": 0.0174,
         "speaker-16": 0.0407
       },
-      "characterErrorRate": 0.0165,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 26,
-        "insertions": 14,
-        "referenceWords": 2752,
-        "substitutions": 33
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 1286368480,
-          "name": "nemotron-3.5-asr-streaming-0.6b-f16.gguf",
-          "sha256": "14cbc98df495d8ab452c6a4ac367136d94ab5da55e73afaa96ba4f749dd95d09"
-        }
-      ],
-      "id": "nemotron-3.5-asr-streaming",
-      "latencyMaxMs": 331,
-      "latencyMedianMs": 125,
-      "latencyP90Ms": 246,
-      "licence": "OpenMDW-1.1",
-      "loadSeconds": 0.7,
-      "maker": "NVIDIA",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Nemotron 3.5 ASR Streaming 0.6B",
-      "peakMemoryGigabytes": 1.55,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 51.6,
-          "score": 86,
-          "weight": 60,
-          "why": "2.7% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 18.3,
-          "score": 73,
-          "weight": 25,
-          "why": "0.13 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 12.5,
-          "score": 83,
-          "weight": 15,
-          "why": "0.25 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 82,
-      "sizeGigabytes": 1.29,
-      "source": "https://huggingface.co/cstr/nemotron-3.5-asr-streaming-GGUF/resolve/bbd95a9ca5fa0dfca3312a122dfc45a2b578b9c2/nemotron-3.5-asr-streaming-0.6b-f16.gguf",
       "strengths": [
         "2.7% word errors"
       ],
-      "utterancesWithoutText": 4,
       "weaknesses": [],
+      "loadSeconds": 1,
+      "latencyMaxMs": 407,
+      "latencyP90Ms": 258,
       "withinTarget": 1,
-      "wordErrorRate": 0.0265
+      "sizeGigabytes": 1.29,
+      "wordErrorRate": 0.0265,
+      "latencyMedianMs": 135,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0165,
+      "peakMemoryGigabytes": 1.7,
+      "utterancesWithoutText": 4
     },
     {
+      "id": "lfm3-audio-2b",
+      "mode": "streaming",
+      "name": "LFM3-Audio 2B",
+      "files": [
+        {
+          "name": "LFM3-Audio-2B-Q8_0.gguf",
+          "bytes": 1846236704,
+          "sha256": "d4e36902ba8f0ee7b333596030a59d650f88ac76660b4d9ba5ff77c3c2258fc0"
+        },
+        {
+          "name": "mmproj-LFM3-Audio-2B-Q8_0.gguf",
+          "bytes": 303811840,
+          "sha256": "2b6648b1fd48af16aa0877b0592b144d15070783673e038a379fdbc51d40e365"
+        }
+      ],
+      "maker": "Liquid AI",
+      "score": 71,
+      "engine": "llama-server (realtime)",
+      "errors": {
+        "deletions": 22,
+        "insertions": 14,
+        "substitutions": 11,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF",
+      "licence": "LFM Open",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "1.7% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.63 s typical wait",
+          "area": "Typical wait",
+          "score": 25,
+          "points": 6.3,
+          "weight": 25
+        },
+        {
+          "why": "1.08 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 34,
+          "points": 5.1,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0291,
         "speaker-02": 0.0058,
@@ -1501,74 +1471,74 @@
         "speaker-15": 0.0291,
         "speaker-16": 0.0233
       },
-      "characterErrorRate": 0.0126,
-      "coverage": 100,
-      "engine": "llama-server (realtime)",
-      "errors": {
-        "deletions": 22,
-        "insertions": 14,
-        "referenceWords": 2752,
-        "substitutions": 11
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 1846236704,
-          "name": "LFM3-Audio-2B-Q8_0.gguf",
-          "sha256": "d4e36902ba8f0ee7b333596030a59d650f88ac76660b4d9ba5ff77c3c2258fc0"
-        },
-        {
-          "bytes": 303811840,
-          "name": "mmproj-LFM3-Audio-2B-Q8_0.gguf",
-          "sha256": "2b6648b1fd48af16aa0877b0592b144d15070783673e038a379fdbc51d40e365"
-        }
-      ],
-      "id": "lfm3-audio-2b",
-      "latencyMaxMs": 1364,
-      "latencyMedianMs": 628,
-      "latencyP90Ms": 1082,
-      "licence": "LFM Open",
-      "loadSeconds": 1.3,
-      "maker": "Liquid AI",
-      "missing": [],
-      "mode": "streaming",
-      "name": "LFM3-Audio 2B",
-      "peakMemoryGigabytes": 2.09,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "1.7% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 6.4,
-          "score": 26,
-          "weight": 25,
-          "why": "0.63 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 5.1,
-          "score": 34,
-          "weight": 15,
-          "why": "1.08 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 72,
-      "sizeGigabytes": 2.15,
-      "source": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF",
       "strengths": [
         "1.7% word errors"
       ],
-      "utterancesWithoutText": 8,
       "weaknesses": [],
-      "withinTarget": 0.843,
-      "wordErrorRate": 0.0171
+      "loadSeconds": 1.6,
+      "latencyMaxMs": 1370,
+      "latencyP90Ms": 1082,
+      "withinTarget": 0.84,
+      "sizeGigabytes": 2.15,
+      "wordErrorRate": 0.0171,
+      "latencyMedianMs": 633,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0126,
+      "peakMemoryGigabytes": 2.24,
+      "utterancesWithoutText": 8
     },
     {
+      "id": "voxtral-mini-4b-realtime",
+      "mode": "streaming",
+      "name": "Voxtral Mini 4B Realtime",
+      "files": [
+        {
+          "name": "Voxtral-Mini-4B-Realtime-2602-Q8_0.gguf",
+          "bytes": 3657630944,
+          "sha256": "aa1df815ca5f95c0d964efef9661a138734f4419f68b86947feacdd19ea142d3"
+        },
+        {
+          "name": "mmproj-Voxtral-Mini-4B-Realtime-2602-Q8_0.gguf",
+          "bytes": 1063756032,
+          "sha256": "f28ae3e40f2b610c1c39b5c936ae854b73d0fc487518c6f69b76c22dbcea9ee3"
+        }
+      ],
+      "maker": "Mistral",
+      "score": 70,
+      "engine": "llama-server (realtime)",
+      "errors": {
+        "deletions": 6,
+        "insertions": 13,
+        "substitutions": 5,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/ggml-org/Voxtral-Mini-4B-Realtime-2602-GGUF",
+      "licence": "Apache-2.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "0.9% word errors",
+          "area": "Accuracy",
+          "score": 100,
+          "points": 60,
+          "weight": 60
+        },
+        {
+          "why": "0.82 s typical wait",
+          "area": "Typical wait",
+          "score": 18,
+          "points": 4.5,
+          "weight": 25
+        },
+        {
+          "why": "0.97 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 38,
+          "points": 5.7,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0058,
         "speaker-02": 0,
@@ -1576,10 +1546,10 @@
         "speaker-04": 0.0058,
         "speaker-05": 0.0058,
         "speaker-06": 0,
-        "speaker-07": 0.0291,
+        "speaker-07": 0.0233,
         "speaker-08": 0.0058,
-        "speaker-09": 0,
-        "speaker-10": 0,
+        "speaker-09": 0.0116,
+        "speaker-10": 0.0233,
         "speaker-11": 0.0291,
         "speaker-12": 0,
         "speaker-13": 0,
@@ -1587,74 +1557,148 @@
         "speaker-15": 0,
         "speaker-16": 0.0233
       },
-      "characterErrorRate": 0.0049,
-      "coverage": 100,
-      "engine": "llama-server (realtime)",
-      "errors": {
-        "deletions": 4,
-        "insertions": 9,
-        "referenceWords": 2752,
-        "substitutions": 6
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 3657630944,
-          "name": "Voxtral-Mini-4B-Realtime-2602-Q8_0.gguf",
-          "sha256": "aa1df815ca5f95c0d964efef9661a138734f4419f68b86947feacdd19ea142d3"
-        },
-        {
-          "bytes": 1063756032,
-          "name": "mmproj-Voxtral-Mini-4B-Realtime-2602-Q8_0.gguf",
-          "sha256": "f28ae3e40f2b610c1c39b5c936ae854b73d0fc487518c6f69b76c22dbcea9ee3"
-        }
-      ],
-      "id": "voxtral-mini-4b-realtime",
-      "latencyMaxMs": 1104,
-      "latencyMedianMs": 833,
-      "latencyP90Ms": 982,
-      "licence": "Apache-2.0",
-      "loadSeconds": 4,
-      "maker": "Mistral",
-      "missing": [],
-      "mode": "streaming",
-      "name": "Voxtral Mini 4B Realtime",
-      "peakMemoryGigabytes": 14,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 60,
-          "score": 100,
-          "weight": 60,
-          "why": "0.7% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 4.3,
-          "score": 17,
-          "weight": 25,
-          "why": "0.83 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 5.6,
-          "score": 37,
-          "weight": 15,
-          "why": "0.98 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 70,
-      "sizeGigabytes": 4.72,
-      "source": "https://huggingface.co/ggml-org/Voxtral-Mini-4B-Realtime-2602-GGUF",
       "strengths": [
-        "0.7% word errors"
+        "0.9% word errors"
       ],
-      "utterancesWithoutText": 3,
       "weaknesses": [],
-      "withinTarget": 0.934,
-      "wordErrorRate": 0.0069
+      "loadSeconds": 3.6,
+      "latencyMaxMs": 1094,
+      "latencyP90Ms": 968,
+      "withinTarget": 0.947,
+      "sizeGigabytes": 4.72,
+      "wordErrorRate": 0.0087,
+      "latencyMedianMs": 818,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0068,
+      "peakMemoryGigabytes": 14,
+      "utterancesWithoutText": 4
     },
     {
+      "id": "higgs-audio-v3-stt",
+      "mode": "whole utterance",
+      "name": "Higgs Audio v3 STT",
+      "files": [
+        {
+          "name": "higgs-stt-q4_k.gguf",
+          "bytes": 2431386016,
+          "sha256": "4435555c4995edcae244e88eff2197727a6623b4f24bc16399fda5c2f5db1812"
+        }
+      ],
+      "maker": "Boson AI",
+      "score": 56,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 175,
+        "insertions": 15,
+        "substitutions": 2,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/higgs-audio-v3-stt-GGUF/resolve/main/higgs-stt-q4_k.gguf",
+      "licence": "Apache-2.0",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "7.0% word errors",
+          "area": "Accuracy",
+          "score": 38,
+          "points": 22.8,
+          "weight": 60
+        },
+        {
+          "why": "0.10 s typical wait",
+          "area": "Typical wait",
+          "score": 79,
+          "points": 19.7,
+          "weight": 25
+        },
+        {
+          "why": "0.22 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 87,
+          "points": 13.1,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
+      "bySpeaker": {
+        "speaker-01": 0,
+        "speaker-02": 0,
+        "speaker-03": 0.0058,
+        "speaker-04": 0.0058,
+        "speaker-05": 0,
+        "speaker-06": 0,
+        "speaker-07": 1,
+        "speaker-08": 0.0174,
+        "speaker-09": 0,
+        "speaker-10": 0.0291,
+        "speaker-11": 0.0291,
+        "speaker-12": 0,
+        "speaker-13": 0,
+        "speaker-14": 0.0058,
+        "speaker-15": 0,
+        "speaker-16": 0.0233
+      },
+      "strengths": [],
+      "weaknesses": [],
+      "loadSeconds": 0.4,
+      "latencyMaxMs": 260,
+      "latencyP90Ms": 220,
+      "withinTarget": 0.947,
+      "sizeGigabytes": 2.43,
+      "wordErrorRate": 0.0698,
+      "latencyMedianMs": 103,
+      "failedUtterances": 17,
+      "characterErrorRate": 0.0676,
+      "peakMemoryGigabytes": 2.82,
+      "utterancesWithoutText": 17
+    },
+    {
+      "id": "moonshine-streaming-medium",
+      "mode": "whole utterance",
+      "name": "Moonshine Streaming Medium",
+      "files": [
+        {
+          "name": "moonshine-streaming-medium-q4_k.gguf",
+          "bytes": 190998560,
+          "sha256": "e40e0f24fa1ae70aa09287b1cda2203811bf8170fa6dcfa0b877060fd6d1450f"
+        }
+      ],
+      "maker": "Useful Sensors",
+      "score": 46,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 3,
+        "insertions": 55,
+        "substitutions": 37,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/moonshine-streaming-medium-GGUF/resolve/main/moonshine-streaming-medium-q4_k.gguf",
+      "licence": "MIT",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "3.5% word errors",
+          "area": "Accuracy",
+          "score": 73,
+          "points": 43.7,
+          "weight": 60
+        },
+        {
+          "why": "1.09 s typical wait",
+          "area": "Typical wait",
+          "score": 9,
+          "points": 2.3,
+          "weight": 25
+        },
+        {
+          "why": "3.48 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 0,
+          "points": 0,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.0116,
         "speaker-02": 0.0174,
@@ -1673,72 +1717,72 @@
         "speaker-15": 0.0174,
         "speaker-16": 0.0814
       },
-      "characterErrorRate": 0.0183,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 3,
-        "insertions": 55,
-        "referenceWords": 2752,
-        "substitutions": 37
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 190998560,
-          "name": "moonshine-streaming-medium-q4_k.gguf",
-          "sha256": "e40e0f24fa1ae70aa09287b1cda2203811bf8170fa6dcfa0b877060fd6d1450f"
-        }
-      ],
-      "id": "moonshine-streaming-medium",
-      "latencyMaxMs": 5281,
-      "latencyMedianMs": 1102,
-      "latencyP90Ms": 3491,
-      "licence": "MIT",
-      "loadSeconds": 0.1,
-      "maker": "Useful Sensors",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Moonshine Streaming Medium",
-      "peakMemoryGigabytes": 0.19,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 43.7,
-          "score": 73,
-          "weight": 60,
-          "why": "3.5% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 2.3,
-          "score": 9,
-          "weight": 25,
-          "why": "1.10 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 0,
-          "score": 0,
-          "weight": 15,
-          "why": "3.49 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 46,
-      "sizeGigabytes": 0.19,
-      "source": "https://huggingface.co/cstr/moonshine-streaming-medium-GGUF/resolve/main/moonshine-streaming-medium-q4_k.gguf",
       "strengths": [
         "3.5% word errors"
       ],
-      "utterancesWithoutText": 0,
       "weaknesses": [],
+      "loadSeconds": 0.2,
+      "latencyMaxMs": 5265,
+      "latencyP90Ms": 3478,
       "withinTarget": 0.451,
-      "wordErrorRate": 0.0345
+      "sizeGigabytes": 0.19,
+      "wordErrorRate": 0.0345,
+      "latencyMedianMs": 1094,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.0183,
+      "peakMemoryGigabytes": 0.19,
+      "utterancesWithoutText": 0
     },
     {
+      "id": "kyutai-stt-1b",
+      "mode": "whole utterance",
+      "name": "Kyutai STT 1B",
+      "files": [
+        {
+          "name": "kyutai-stt-1b-q4_k.gguf",
+          "bytes": 666565184,
+          "sha256": "32937b2c337e8b8b1bfd68bc90f07a1dbc9fcdfd5e7099dc770e15f0cbff512e"
+        }
+      ],
+      "maker": "Kyutai",
+      "score": 26,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 659,
+        "insertions": 24,
+        "substitutions": 566,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/kyutai-stt-1b-GGUF/resolve/main/kyutai-stt-1b-q4_k.gguf",
+      "licence": "MIT",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "45.4% word errors",
+          "area": "Accuracy",
+          "score": 0,
+          "points": 0,
+          "weight": 60
+        },
+        {
+          "why": "0.18 s typical wait",
+          "area": "Typical wait",
+          "score": 63,
+          "points": 15.7,
+          "weight": 25
+        },
+        {
+          "why": "0.42 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 66,
+          "points": 9.9,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.3895,
-        "speaker-02": 0.2733,
+        "speaker-02": 1,
         "speaker-03": 0.4477,
         "speaker-04": 0.314,
         "speaker-05": 0.3721,
@@ -1754,69 +1798,69 @@
         "speaker-15": 0.4244,
         "speaker-16": 0.657
       },
-      "characterErrorRate": 0.2947,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 505,
-        "insertions": 25,
-        "referenceWords": 2752,
-        "substitutions": 594
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 666565184,
-          "name": "kyutai-stt-1b-q4_k.gguf",
-          "sha256": "32937b2c337e8b8b1bfd68bc90f07a1dbc9fcdfd5e7099dc770e15f0cbff512e"
-        }
-      ],
-      "id": "kyutai-stt-1b",
-      "latencyMaxMs": 639,
-      "latencyMedianMs": 189,
-      "latencyP90Ms": 445,
-      "licence": "MIT",
-      "loadSeconds": 0.4,
-      "maker": "Kyutai",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "Kyutai STT 1B",
-      "peakMemoryGigabytes": 0.78,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 0,
-          "score": 0,
-          "weight": 60,
-          "why": "40.8% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 15.2,
-          "score": 61,
-          "weight": 25,
-          "why": "0.19 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 9.6,
-          "score": 64,
-          "weight": 15,
-          "why": "0.45 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 25,
-      "sizeGigabytes": 0.67,
-      "source": "https://huggingface.co/cstr/kyutai-stt-1b-GGUF/resolve/main/kyutai-stt-1b-q4_k.gguf",
       "strengths": [],
-      "utterancesWithoutText": 46,
       "weaknesses": [
-        "40.8% word errors"
+        "45.4% word errors"
       ],
-      "withinTarget": 1,
-      "wordErrorRate": 0.4084
+      "loadSeconds": 0.2,
+      "latencyMaxMs": 611,
+      "latencyP90Ms": 419,
+      "withinTarget": 0.937,
+      "sizeGigabytes": 0.67,
+      "wordErrorRate": 0.4539,
+      "latencyMedianMs": 178,
+      "failedUtterances": 20,
+      "characterErrorRate": 0.345,
+      "peakMemoryGigabytes": 0.92,
+      "utterancesWithoutText": 65
     },
     {
+      "id": "vibevoice-asr-streaming-1.5b",
+      "mode": "whole utterance",
+      "name": "VibeVoice-ASR-Streaming 1.5B",
+      "files": [
+        {
+          "name": "vibevoice-asr-streaming-1.5b-q4_k.gguf",
+          "bytes": 1860361920,
+          "sha256": "bc81d02e195dd248e259c7df66522061ac51fd803488666e0a819cda87cc29c5"
+        }
+      ],
+      "maker": "Microsoft",
+      "score": 21,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 199,
+        "insertions": 64,
+        "substitutions": 679,
+        "referenceWords": 2752
+      },
+      "source": "https://huggingface.co/cstr/vibevoice-asr-streaming-1.5b-GGUF/resolve/main/vibevoice-asr-streaming-1.5b-q4_k.gguf",
+      "licence": "MIT",
+      "missing": [],
+      "reasons": [
+        {
+          "why": "34.2% word errors",
+          "area": "Accuracy",
+          "score": 0,
+          "points": 0,
+          "weight": 60
+        },
+        {
+          "why": "0.28 s typical wait",
+          "area": "Typical wait",
+          "score": 49,
+          "points": 12.3,
+          "weight": 25
+        },
+        {
+          "why": "0.52 s for the slowest 1 in 10",
+          "area": "Slow wait",
+          "score": 59,
+          "points": 8.8,
+          "weight": 15
+        }
+      ],
+      "coverage": 100,
       "bySpeaker": {
         "speaker-01": 0.3256,
         "speaker-02": 0.0698,
@@ -1835,67 +1879,21 @@
         "speaker-15": 0.186,
         "speaker-16": 0.6105
       },
-      "characterErrorRate": 0.2374,
-      "coverage": 100,
-      "engine": "crispasr",
-      "errors": {
-        "deletions": 199,
-        "insertions": 64,
-        "referenceWords": 2752,
-        "substitutions": 679
-      },
-      "failedUtterances": 0,
-      "files": [
-        {
-          "bytes": 1860361920,
-          "name": "vibevoice-asr-streaming-1.5b-q4_k.gguf",
-          "sha256": "bc81d02e195dd248e259c7df66522061ac51fd803488666e0a819cda87cc29c5"
-        }
-      ],
-      "id": "vibevoice-asr-streaming-1.5b",
-      "latencyMaxMs": 742,
-      "latencyMedianMs": 321,
-      "latencyP90Ms": 592,
-      "licence": "MIT",
-      "loadSeconds": 1,
-      "maker": "Microsoft",
-      "missing": [],
-      "mode": "whole utterance",
-      "name": "VibeVoice-ASR-Streaming 1.5B",
-      "peakMemoryGigabytes": 1.95,
-      "reasons": [
-        {
-          "area": "Accuracy",
-          "points": 0,
-          "score": 0,
-          "weight": 60,
-          "why": "34.2% word errors"
-        },
-        {
-          "area": "Typical wait",
-          "points": 11.3,
-          "score": 45,
-          "weight": 25,
-          "why": "0.32 s typical wait"
-        },
-        {
-          "area": "Slow wait",
-          "points": 8.1,
-          "score": 54,
-          "weight": 15,
-          "why": "0.59 s for the slowest 1 in 10"
-        }
-      ],
-      "score": 19,
-      "sizeGigabytes": 1.86,
-      "source": "https://huggingface.co/cstr/vibevoice-asr-streaming-1.5b-GGUF/resolve/main/vibevoice-asr-streaming-1.5b-q4_k.gguf",
       "strengths": [],
-      "utterancesWithoutText": 0,
       "weaknesses": [
         "34.2% word errors"
       ],
+      "loadSeconds": 1.3,
+      "latencyMaxMs": 649,
+      "latencyP90Ms": 516,
       "withinTarget": 1,
-      "wordErrorRate": 0.3423
+      "sizeGigabytes": 1.86,
+      "wordErrorRate": 0.3423,
+      "latencyMedianMs": 282,
+      "failedUtterances": 0,
+      "characterErrorRate": 0.2374,
+      "peakMemoryGigabytes": 1.87,
+      "utterancesWithoutText": 0
     }
   ]
 }
