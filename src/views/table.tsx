@@ -75,7 +75,7 @@ export function TableView() {
             <Leaderboard rows={shown} rowKey={model => model.id} defaultSort="score" columns={COLUMNS} />
             <p className="text-sm text-muted-foreground">
                 {sampleSentence()} Everyone read the same twenty things people say to a voice assistant. The score, out of 100, weighs accuracy most, then speed. Word errors count every word a model got wrong, missed or added. The wait is how
-                long after each line its full text arrived, on {RUN.hardware?.chip ?? 'a Mac'}. Pick a model to see every line it heard.
+                long after each line its full text arrived, on {RUN.hardware?.name ? `a ${RUN.hardware.name} (${RUN.hardware.chip})` : (RUN.hardware?.chip ?? 'a Mac')}. Pick a model to see every line it heard.
             </p>
         </div>
     )

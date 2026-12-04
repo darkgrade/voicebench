@@ -23,6 +23,7 @@ function Reading({ contents, tested = false, children }: { contents: { id: strin
                     {hardware && (
                         <div className="flex flex-col gap-1">
                             <p className={TYPE.label}>Tested on</p>
+                            {hardware.name && <p>{hardware.name}</p>}
                             <p>
                                 {hardware.chip}, {hardware.memoryGigabytes} GB
                             </p>

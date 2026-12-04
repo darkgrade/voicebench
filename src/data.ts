@@ -97,7 +97,7 @@ export interface Speaker {
 
 export interface RunDetails {
     date?: string
-    hardware?: { machine?: string; chip?: string; memoryGigabytes?: number; macOS?: string }
+    hardware?: { name?: string; machine?: string; chip?: string; memoryGigabytes?: number; macOS?: string }
     engines?: Record<string, unknown>
     input?: { speakers?: Speaker[]; utteranceDetector?: string; endOfUtteranceSeconds?: number }
     method?: Record<string, string>
