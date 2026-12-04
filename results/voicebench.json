@@ -162,6 +162,7 @@
   },
   "version": 1,
   "hardware": {
+    "name": "Mac Studio",
     "chip": "Apple M5 Ultra",
     "cores": 36,
     "macOS": "27.2.1 (26B131)",
