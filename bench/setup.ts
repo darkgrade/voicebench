@@ -15,9 +15,10 @@ import {
     RUNNERS_DIRECTORY,
     VOICE_MODELS,
     SPEECH_MODELS,
+    type VoiceModel,
 } from '@bench/models'
 import { execFileSync } from 'node:child_process'
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 /** Python packages per environment, pinned. Bark Pro needs transformers 5; qwen-asr pins 4.x, so Musci-ASR gets its own. */
@@ -65,29 +66,34 @@ function installPython(): void {
     }
 }
 
-function installModels(): void {
-    mkdirSync(CRISPASR_MODELS, { recursive: true })
-    for (const model of VOICE_MODELS) {
-        const engine = model.engine
-        if (engine.kind === 'crispasr') {
-            const destination = join(CRISPASR_MODELS, engine.file)
-            if (!existsSync(destination)) download(engine.source, destination)
-            continue
+/** Downloads one model's files into the cache, skipping any already there. */
+export function installModel(model: VoiceModel): void {
+    const engine = model.engine
+    if (engine.kind === 'crispasr') {
+        mkdirSync(CRISPASR_MODELS, { recursive: true })
+        const destination = join(CRISPASR_MODELS, engine.file)
+        if (!existsSync(destination)) {
+            // Into a partial file first, so an interrupted download is never mistaken for a model.
+            download(engine.source, `${destination}.part`)
+            renameSync(`${destination}.part`, destination)
         }
-        if (engine.kind === 'python') {
-            // Musci-ASR loads by repository id into the Hugging Face cache on first use.
-            if (!engine.path.startsWith('bark/')) continue
-            const destination = join(SPEECH_MODELS, engine.path)
-            if (!existsSync(destination)) run('hf', 'download', engine.source.replace('https://huggingface.co/', ''), '--local-dir', destination)
-            continue
-        }
-        const directory = join(LLAMA_MODELS, engine.directory)
-        const missing = [engine.model, engine.projector].filter(file => !existsSync(join(directory, file)))
-        if (missing.length) run('hf', 'download', engine.directory.replace('__', '/'), ...missing, '--local-dir', directory)
+        return
     }
+    if (engine.kind === 'python') {
+        // Musci-ASR loads by repository id into the Hugging Face cache on first use.
+        if (!engine.path.startsWith('bark/')) return
+        const destination = join(SPEECH_MODELS, engine.path)
+        if (!existsSync(destination)) run('hf', 'download', engine.source.replace('https://huggingface.co/', ''), '--local-dir', destination)
+        return
+    }
+    const directory = join(LLAMA_MODELS, engine.directory)
+    const missing = [engine.model, engine.projector].filter(file => !existsSync(join(directory, file)))
+    if (missing.length) run('hf', 'download', engine.directory.replace('__', '/'), ...missing, '--local-dir', directory)
 }
 
-installEngines()
-installPython()
-installModels()
-console.log(`voicebench: everything is in ${CACHE_DIRECTORY}`)
+if (import.meta.main) {
+    installEngines()
+    installPython()
+    for (const model of VOICE_MODELS) installModel(model)
+    console.log(`voicebench: everything is in ${CACHE_DIRECTORY}`)
+}

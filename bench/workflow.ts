@@ -14,6 +14,7 @@
 import { withGpu } from '@bench/gpu-lock'
 import { MODEL_DIRECTORY, type EngineStats, RAW_DIRECTORY, RESULTS_PATH, type SpeakerResults, type UtteranceResult, assignStreamedWords, engineStats, launch, modelRow, runDetails, runningEngines, slice, streamRecording, transcribe } from '@bench/run'
 import { CRISPASR_MODELS, LLAMA_MODELS, RUNNERS_DIRECTORY, VOICE_MODELS, type VoiceModel, SPEECH_MODELS } from '@bench/models'
+import { installModel } from '@bench/setup'
 import { type Recording, ROOT, loadRecordings } from '@bench/recordings'
 import { spawnSync } from 'node:child_process'
 import { existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
@@ -135,6 +136,8 @@ export async function voicebench() {
                     if (waited % 60_000 === 0) await context.log('Waiting for another engine to stop before measuring')
                     await new Promise(resolve => setTimeout(resolve, 2000))
                 }
+                await context.log('Checking the model files, downloading any that are missing')
+                installModel(model)
                 await context.log('Loading the model')
                 mkdirSync(RAW_DIRECTORY, { recursive: true })
                 const launched = await launch(model, join(RAW_DIRECTORY, `${model.id}.server.log`))
