@@ -17,7 +17,7 @@ import {
     SPEECH_MODELS,
 } from '@bench/models'
 import { execFileSync } from 'node:child_process'
-import { existsSync, mkdirSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
 /** Python packages per environment, pinned. Bark Pro needs transformers 5; qwen-asr pins 4.x, so Musci-ASR gets its own. */
@@ -42,12 +42,16 @@ function installEngines(): void {
         download(`https://github.com/ggml-org/llama.cpp/releases/download/${LLAMA_CPP_RELEASE}/llama-${LLAMA_CPP_RELEASE}-bin-macos-arm64.tar.gz`, archive)
         run('tar', '-xzf', archive, '-C', directory, '--strip-components', '1')
     }
+    // The binary is reinstalled when CRISPASR_RELEASE changes: newer releases add backends (cohere_v2 arrived in v0.8.57).
+    const directory = join(CACHE_DIRECTORY, 'crispasr')
+    const installed = join(directory, 'RELEASE')
+    if (existsSync(CRISPASR_BINARY) && (!existsSync(installed) || readFileSync(installed, 'utf8').trim() !== CRISPASR_RELEASE)) rmSync(join(directory, 'crispasr-macos-arm64'), { recursive: true, force: true })
     if (!existsSync(CRISPASR_BINARY)) {
-        const directory = join(CACHE_DIRECTORY, 'crispasr')
         mkdirSync(directory, { recursive: true })
         const archive = join(directory, 'crispasr.tar.gz')
         download(`https://github.com/CrispStrobe/CrispASR/releases/download/${CRISPASR_RELEASE}/crispasr-macos-arm64.tar.gz`, archive)
         run('tar', '-xzf', archive, '-C', directory)
+        writeFileSync(installed, CRISPASR_RELEASE)
     }
 }
 
