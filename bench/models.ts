@@ -9,7 +9,7 @@ import { join } from 'node:path'
 
 /** Engines, models and Python environments live outside the repo (tens of GB). */
 export const CACHE_DIRECTORY = process.env.BENCH_CACHE ?? join(homedir(), '.cache', 'darkgrade-bench', 'voicebench')
-export const CRISPASR_RELEASE = 'v0.8.53'
+export const CRISPASR_RELEASE = 'v0.8.57'
 export const CRISPASR_BINARY = join(CACHE_DIRECTORY, 'crispasr', 'crispasr-macos-arm64', 'crispasr')
 /** Every downloaded model lives on the models drive, by kind (MODELS, default /Volumes/models): speech models in
  *  speech-to-text, by runtime (gguf for llama.cpp, crispasr, bark, and Hugging Face's own cache for the rest). */
@@ -67,6 +67,8 @@ export const VOICE_MODELS: VoiceModel[] = [
     { id: 'nemotron-3.5-asr-streaming', name: 'Nemotron 3.5 ASR Streaming 0.6B', maker: 'NVIDIA', licence: 'OpenMDW-1.1', engine: { ...(crispasr('nemotron', 'cstr/nemotron-3.5-asr-streaming-GGUF', 'nemotron-3.5-asr-streaming-0.6b-f16.gguf') as Extract<VoiceEngine, { kind: 'crispasr' }>), source: 'https://huggingface.co/cstr/nemotron-3.5-asr-streaming-GGUF/resolve/bbd95a9ca5fa0dfca3312a122dfc45a2b578b9c2/nemotron-3.5-asr-streaming-0.6b-f16.gguf' } },
     { id: 'canary-qwen-2.5b', name: 'Canary-Qwen 2.5B', maker: 'NVIDIA', licence: 'CC-BY-4.0', engine: crispasr('canary-qwen', 'cstr/canary-qwen-2.5b-GGUF', 'canary-qwen-2.5b-q4_k.gguf') },
     { id: 'cohere-transcribe', name: 'Cohere Transcribe 03-2026', maker: 'Cohere', licence: 'Apache-2.0', engine: crispasr('cohere', 'cstr/cohere-transcribe-03-2026-GGUF', 'cohere-transcribe-q4_k.gguf') },
+    { id: 'cohere-transcribe-2', name: 'Cohere Transcribe 2', maker: 'Cohere', licence: 'Apache-2.0', engine: crispasr('cohere_v2', 'cstr/cohere-transcribe-2.0-GGUF', 'cohere-transcribe-2-q4_k.gguf') },
+    { id: 'cohere-transcribe-2-nano', name: 'Cohere Transcribe 2 Nano', maker: 'Cohere', licence: 'Apache-2.0', engine: crispasr('cohere_v2', 'cstr/cohere-transcribe-2.0-nano-GGUF', 'cohere-transcribe-2-nano-q4_k.gguf') },
     { id: 'higgs-audio-v3-stt', name: 'Higgs Audio v3 STT', maker: 'Boson AI', licence: 'Apache-2.0', engine: crispasr('higgs-stt', 'cstr/higgs-audio-v3-stt-GGUF', 'higgs-stt-q4_k.gguf') },
     { id: 'vibevoice-asr-streaming-1.5b', name: 'VibeVoice-ASR-Streaming 1.5B', maker: 'Microsoft', licence: 'MIT', engine: crispasr('vibevoice-streaming', 'cstr/vibevoice-asr-streaming-1.5b-GGUF', 'vibevoice-asr-streaming-1.5b-q4_k.gguf') },
     { id: 'kyutai-stt-1b', name: 'Kyutai STT 1B', maker: 'Kyutai', licence: 'MIT', engine: crispasr('kyutai-stt', 'cstr/kyutai-stt-1b-GGUF', 'kyutai-stt-1b-q4_k.gguf') },
