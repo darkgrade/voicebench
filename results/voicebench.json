@@ -1,175 +1,175 @@
 {
-  "date": "2026-12-07T21:04:44.945Z",
-  "input": {
-    "script": "script/reading-script.md",
-    "speakers": [
-      {
-        "id": "speaker-01",
-        "file": "speaker-01.wav",
-        "utterances": 20,
-        "audioSeconds": 63.83,
-        "publishAudio": true,
-        "recordingSha256": "28d018ac138b4da48b37029ebf251ee8d5ca848af4910fdcee60eb419997dc34"
-      },
-      {
-        "id": "speaker-02",
-        "file": "speaker-02.wav",
-        "utterances": 20,
-        "audioSeconds": 90.62,
-        "publishAudio": true,
-        "recordingSha256": "661c62a6f2858d6fff2caeabd3cd6ec10afb09b8200d0cf31c536d25a677c1f2"
-      },
-      {
-        "id": "speaker-03",
-        "file": "speaker-03.wav",
-        "utterances": 20,
-        "audioSeconds": 70.66,
-        "publishAudio": true,
-        "recordingSha256": "8afcf989a55cdcf400220c67e64cdb49b2390eecfdbcec22dc2e04b05696431a"
-      },
-      {
-        "id": "speaker-04",
-        "file": "speaker-04.wav",
-        "utterances": 21,
-        "audioSeconds": 82.96,
-        "publishAudio": true,
-        "recordingSha256": "a965aea97fe3ad6a3346aa766b003286d893eecb2f022d19efeb5d019881eb41"
-      },
-      {
-        "id": "speaker-05",
-        "file": "speaker-05.wav",
-        "utterances": 20,
-        "audioSeconds": 65.19,
-        "publishAudio": true,
-        "recordingSha256": "efdee08d87c9e65ee3b4f58ef877899100f43ed7041c9ec49eed925073f23132"
-      },
-      {
-        "id": "speaker-06",
-        "file": "speaker-06.wav",
-        "utterances": 20,
-        "audioSeconds": 76.03,
-        "publishAudio": true,
-        "recordingSha256": "f94a1c9fa0a978af9627a94c49517edd8e505a503e945b4650013fc491a9e3e4"
-      },
-      {
-        "id": "speaker-07",
-        "file": "speaker-07.wav",
-        "utterances": 17,
-        "audioSeconds": 56.54,
-        "publishAudio": true,
-        "recordingSha256": "648472da4294d6f933f7a32f2b10875bafbf8abd577e46ab6d57b5d6dea6947a"
-      },
-      {
-        "id": "speaker-08",
-        "file": "speaker-08.wav",
-        "utterances": 20,
-        "audioSeconds": 83.61,
-        "publishAudio": true,
-        "recordingSha256": "13e975059a17a7d8e5bb3395a37b835f714f76d3a83ca4ba3eb134d99c1ee7ac"
-      },
-      {
-        "id": "speaker-09",
-        "file": "speaker-09.wav",
-        "utterances": 19,
-        "audioSeconds": 66.05,
-        "publishAudio": true,
-        "recordingSha256": "60aecbc38f75730efadfa87e01aa8450baa88c236ab82a88b90ed3c642b4ecf0"
-      },
-      {
-        "id": "speaker-10",
-        "file": "speaker-10.wav",
-        "utterances": 20,
-        "audioSeconds": 85.76,
-        "publishAudio": true,
-        "recordingSha256": "a0bfcb4eb50f553caf101a51a6f9e34cbb117cca97b09da84e5f733a3549fec0"
-      },
-      {
-        "id": "speaker-11",
-        "file": "speaker-11.wav",
-        "utterances": 20,
-        "audioSeconds": 80.43,
-        "publishAudio": true,
-        "recordingSha256": "8ddc7f2d215c5af610792fd24ee1c233cc531b095c3d0f13cf6b4d1038486e33"
-      },
-      {
-        "id": "speaker-12",
-        "file": "speaker-12.wav",
-        "utterances": 20,
-        "audioSeconds": 78.42,
-        "publishAudio": true,
-        "recordingSha256": "500ba9be96b65312944c43d45cd8e65aa4166aaaf65d0c182ec4075d095e0ad3"
-      },
-      {
-        "id": "speaker-13",
-        "file": "speaker-13.wav",
-        "utterances": 20,
-        "audioSeconds": 77.85,
-        "publishAudio": true,
-        "recordingSha256": "5868e5dcccd338c3decfb0b8a4b59216380c0e6b8e1bf89ce781ce538b14d7ea"
-      },
-      {
-        "id": "speaker-14",
-        "file": "speaker-14.wav",
-        "utterances": 20,
-        "audioSeconds": 83.2,
-        "publishAudio": true,
-        "recordingSha256": "77e447b294f875692ea83768481895a015cdc0f49759dad352b6c9b9d2cdfbdb"
-      },
-      {
-        "id": "speaker-15",
-        "file": "speaker-15.wav",
-        "utterances": 20,
-        "audioSeconds": 70.4,
-        "publishAudio": true,
-        "recordingSha256": "fe7e482c7d34e3967040444680416016c75ff2d62e3733f649ce6f4c41846b59"
-      },
-      {
-        "id": "speaker-16",
-        "file": "speaker-16.wav",
-        "utterances": 22,
-        "audioSeconds": 126.21,
-        "publishAudio": true,
-        "recordingSha256": "bbe5071e5282cddfbc5d886a47c47b0519491883fb99604236a567c0195e209d"
-      }
-    ],
-    "scriptSha256": "6aefe06185dfbf3297652e026ad3f2b76e9d5d246067c05e5acc33fa08cc6980",
-    "utteranceDetector": "silero-vad 6.2.1",
-    "endOfUtteranceSeconds": 0.5
-  },
-  "method": {
-    "runs": "One pass per model per recording.",
-    "score": "A 0–100 score from fixed scales, so it doesn't change when other models are added: accuracy (60%: 15% word errors scores 0, 2% scores 100), typical wait (25%: 1.5 s scores 0, 50 ms scores 100) and slow wait, the slowest 1 in 10 (15%: 3 s scores 0, 150 ms scores 100), each on a log scale so every halving counts the same.",
-    "accuracy": "Word and character error rate against the script, pooled over every speaker. Both sides are lower-cased, punctuation removed, contractions expanded, numbers written as digits and British spellings made American. Output markup (Qwen3-ASR language tags, VibeVoice speaker labels) is removed first. Speakers' own slips count against every model alike.",
-    "settings": "Each engine with its defaults, except thinking: models on llama-server run with thinking off (--reasoning off), the same as in Toolbench. The only other arguments are the model files and a port. CrispASR also gets --auto-download, so it may fetch helper files its defaults use; CrispASR and the Python runner have no thinking to turn off.",
-    "isolation": "One model at a time. The run refuses to start a model while any other engine process is alive, and confirms the model's server has exited before the next starts.",
-    "latencyTarget": "1000 ms from the end of an utterance to its final text.",
-    "streamingModels": "Each recording played into /v1/realtime at real speed in 80 ms blocks; an utterance's words are those arriving before the next utterance starts (at most 5 s after it ends); latency is from its end to its last word.",
-    "wholeUtteranceModels": "Each utterance sent alone to POST /v1/audio/transcriptions as soon as it ends; latency is the request time. One utterance is sent untimed first to warm the model up."
-  },
+  "benchmark": "voicebench",
+  "date": "2026-12-07T21:19:15.375Z",
   "engines": {
+    "crispasr": "unknown",
+    "harness": "bun 1.4.5",
+    "llamaServer": "version: 0.9.0-dev (build 12283, commit f3b407ca1)",
     "python": {
       "mlx": "not installed",
-      "torch": "not installed",
-      "qwen-asr": "not installed",
       "mlx-audio": "not installed",
+      "qwen-asr": "not installed",
       "silero-vad": "not installed",
+      "torch": "not installed",
       "transformers": "not installed",
       "transformers (Musci-ASR)": "not installed"
-    },
-    "harness": "bun 1.4.5",
-    "crispasr": "unknown",
-    "llamaServer": "version: 0.9.0-dev (build 12283, commit f3b407ca1)"
+    }
   },
-  "version": 1,
   "hardware": {
     "chip": "Apple M5 Ultra",
-    "name": "Mac Studio",
     "cores": 36,
     "macOS": "27.2.1 (26B131)",
     "machine": "Mac17,15",
-    "memoryGigabytes": 512
+    "memoryGigabytes": 512,
+    "name": "Mac Studio"
   },
-  "benchmark": "voicebench",
+  "input": {
+    "endOfUtteranceSeconds": 0.5,
+    "script": "script/reading-script.md",
+    "scriptSha256": "6aefe06185dfbf3297652e026ad3f2b76e9d5d246067c05e5acc33fa08cc6980",
+    "speakers": [
+      {
+        "audioSeconds": 63.83,
+        "file": "speaker-01.wav",
+        "id": "speaker-01",
+        "publishAudio": true,
+        "recordingSha256": "28d018ac138b4da48b37029ebf251ee8d5ca848af4910fdcee60eb419997dc34",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 90.62,
+        "file": "speaker-02.wav",
+        "id": "speaker-02",
+        "publishAudio": true,
+        "recordingSha256": "661c62a6f2858d6fff2caeabd3cd6ec10afb09b8200d0cf31c536d25a677c1f2",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 70.66,
+        "file": "speaker-03.wav",
+        "id": "speaker-03",
+        "publishAudio": true,
+        "recordingSha256": "8afcf989a55cdcf400220c67e64cdb49b2390eecfdbcec22dc2e04b05696431a",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 82.96,
+        "file": "speaker-04.wav",
+        "id": "speaker-04",
+        "publishAudio": true,
+        "recordingSha256": "a965aea97fe3ad6a3346aa766b003286d893eecb2f022d19efeb5d019881eb41",
+        "utterances": 21
+      },
+      {
+        "audioSeconds": 65.19,
+        "file": "speaker-05.wav",
+        "id": "speaker-05",
+        "publishAudio": true,
+        "recordingSha256": "efdee08d87c9e65ee3b4f58ef877899100f43ed7041c9ec49eed925073f23132",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 76.03,
+        "file": "speaker-06.wav",
+        "id": "speaker-06",
+        "publishAudio": true,
+        "recordingSha256": "f94a1c9fa0a978af9627a94c49517edd8e505a503e945b4650013fc491a9e3e4",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 56.54,
+        "file": "speaker-07.wav",
+        "id": "speaker-07",
+        "publishAudio": true,
+        "recordingSha256": "648472da4294d6f933f7a32f2b10875bafbf8abd577e46ab6d57b5d6dea6947a",
+        "utterances": 17
+      },
+      {
+        "audioSeconds": 83.61,
+        "file": "speaker-08.wav",
+        "id": "speaker-08",
+        "publishAudio": true,
+        "recordingSha256": "13e975059a17a7d8e5bb3395a37b835f714f76d3a83ca4ba3eb134d99c1ee7ac",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 66.05,
+        "file": "speaker-09.wav",
+        "id": "speaker-09",
+        "publishAudio": true,
+        "recordingSha256": "60aecbc38f75730efadfa87e01aa8450baa88c236ab82a88b90ed3c642b4ecf0",
+        "utterances": 19
+      },
+      {
+        "audioSeconds": 85.76,
+        "file": "speaker-10.wav",
+        "id": "speaker-10",
+        "publishAudio": true,
+        "recordingSha256": "a0bfcb4eb50f553caf101a51a6f9e34cbb117cca97b09da84e5f733a3549fec0",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 80.43,
+        "file": "speaker-11.wav",
+        "id": "speaker-11",
+        "publishAudio": true,
+        "recordingSha256": "8ddc7f2d215c5af610792fd24ee1c233cc531b095c3d0f13cf6b4d1038486e33",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 78.42,
+        "file": "speaker-12.wav",
+        "id": "speaker-12",
+        "publishAudio": true,
+        "recordingSha256": "500ba9be96b65312944c43d45cd8e65aa4166aaaf65d0c182ec4075d095e0ad3",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 77.85,
+        "file": "speaker-13.wav",
+        "id": "speaker-13",
+        "publishAudio": true,
+        "recordingSha256": "5868e5dcccd338c3decfb0b8a4b59216380c0e6b8e1bf89ce781ce538b14d7ea",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 83.2,
+        "file": "speaker-14.wav",
+        "id": "speaker-14",
+        "publishAudio": true,
+        "recordingSha256": "77e447b294f875692ea83768481895a015cdc0f49759dad352b6c9b9d2cdfbdb",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 70.4,
+        "file": "speaker-15.wav",
+        "id": "speaker-15",
+        "publishAudio": true,
+        "recordingSha256": "fe7e482c7d34e3967040444680416016c75ff2d62e3733f649ce6f4c41846b59",
+        "utterances": 20
+      },
+      {
+        "audioSeconds": 126.21,
+        "file": "speaker-16.wav",
+        "id": "speaker-16",
+        "publishAudio": true,
+        "recordingSha256": "bbe5071e5282cddfbc5d886a47c47b0519491883fb99604236a567c0195e209d",
+        "utterances": 22
+      }
+    ],
+    "utteranceDetector": "silero-vad 6.2.1"
+  },
+  "method": {
+    "accuracy": "Word and character error rate against the script, pooled over every speaker. Both sides are lower-cased, punctuation removed, contractions expanded, numbers written as digits and British spellings made American. Output markup (Qwen3-ASR language tags, VibeVoice speaker labels) is removed first. Speakers' own slips count against every model alike.",
+    "isolation": "One model at a time. The run refuses to start a model while any other engine process is alive, and confirms the model's server has exited before the next starts.",
+    "latencyTarget": "1000 ms from the end of an utterance to its final text.",
+    "runs": "One pass per model per recording.",
+    "score": "A 0–100 score from fixed scales, so it doesn't change when other models are added: accuracy (60%: 15% word errors scores 0, 2% scores 100), typical wait (25%: 1.5 s scores 0, 50 ms scores 100) and slow wait, the slowest 1 in 10 (15%: 3 s scores 0, 150 ms scores 100), each on a log scale so every halving counts the same.",
+    "settings": "Each engine with its defaults, except thinking: models on llama-server run with thinking off (--reasoning off), the same as in Toolbench. The only other arguments are the model files and a port. CrispASR also gets --auto-download, so it may fetch helper files its defaults use; CrispASR and the Python runner have no thinking to turn off.",
+    "streamingModels": "Each recording played into /v1/realtime at real speed in 80 ms blocks; an utterance's words are those arriving before the next utterance starts (at most 5 s after it ends); latency is from its end to its last word.",
+    "wholeUtteranceModels": "Each utterance sent alone to POST /v1/audio/transcriptions as soon as it ends; latency is the request time. One utterance is sent untimed first to warm the model up."
+  },
+  "version": 1,
   "models": [
     {
       "id": "bark-3.0-plus",
@@ -1897,16 +1897,16 @@
       "utterancesWithoutText": 0
     },
     {
-      "id": "cohere-transcribe-2",
-      "name": "Cohere Transcribe 2",
       "error": "/Users/agents/.cache/darkgrade-bench/voicebench/crispasr/crispasr-macos-arm64/crispasr exited with code 1; see /Users/agents/apps/voicebench/work/voicebench/results/raw/cohere-transcribe-2.server.log",
-      "maker": "Cohere"
+      "id": "cohere-transcribe-2",
+      "maker": "Cohere",
+      "name": "Cohere Transcribe 2"
     },
     {
-      "id": "cohere-transcribe-2-nano",
-      "name": "Cohere Transcribe 2 Nano",
       "error": "/Users/agents/.cache/darkgrade-bench/voicebench/crispasr/crispasr-macos-arm64/crispasr exited with code 1; see /Users/agents/apps/voicebench/work/voicebench/results/raw/cohere-transcribe-2-nano.server.log",
-      "maker": "Cohere"
+      "id": "cohere-transcribe-2-nano",
+      "maker": "Cohere",
+      "name": "Cohere Transcribe 2 Nano"
     }
   ]
 }
