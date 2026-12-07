@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04T09:23:12.127Z",
+  "date": "2026-12-07T21:04:44.945Z",
   "input": {
     "script": "script/reading-script.md",
     "speakers": [
@@ -162,8 +162,8 @@
   },
   "version": 1,
   "hardware": {
-    "name": "Mac Studio",
     "chip": "Apple M5 Ultra",
+    "name": "Mac Studio",
     "cores": 36,
     "macOS": "27.2.1 (26B131)",
     "machine": "Mac17,15",
@@ -1895,6 +1895,18 @@
       "characterErrorRate": 0.2374,
       "peakMemoryGigabytes": 1.87,
       "utterancesWithoutText": 0
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "name": "Cohere Transcribe 2",
+      "error": "/Users/agents/.cache/darkgrade-bench/voicebench/crispasr/crispasr-macos-arm64/crispasr exited with code 1; see /Users/agents/apps/voicebench/work/voicebench/results/raw/cohere-transcribe-2.server.log",
+      "maker": "Cohere"
+    },
+    {
+      "id": "cohere-transcribe-2-nano",
+      "name": "Cohere Transcribe 2 Nano",
+      "error": "/Users/agents/.cache/darkgrade-bench/voicebench/crispasr/crispasr-macos-arm64/crispasr exited with code 1; see /Users/agents/apps/voicebench/work/voicebench/results/raw/cohere-transcribe-2-nano.server.log",
+      "maker": "Cohere"
     }
   ]
 }
