@@ -1,6 +1,6 @@
 {
   "benchmark": "voicebench",
-  "date": "2026-12-07T21:19:15.375Z",
+  "date": "2026-12-07T21:24:35.977Z",
   "engines": {
     "crispasr": "unknown",
     "harness": "bun 1.4.5",
@@ -334,6 +334,88 @@
       "characterErrorRate": 0.0079,
       "peakMemoryGigabytes": 2.6,
       "utterancesWithoutText": 0
+    },
+    {
+      "bySpeaker": {
+        "speaker-01": 0,
+        "speaker-02": 0.0058,
+        "speaker-03": 0,
+        "speaker-04": 0.0058,
+        "speaker-05": 0.0058,
+        "speaker-06": 0,
+        "speaker-07": 0.0291,
+        "speaker-08": 0.0233,
+        "speaker-09": 0,
+        "speaker-10": 0.0116,
+        "speaker-11": 0.0291,
+        "speaker-12": 0.0058,
+        "speaker-13": 0,
+        "speaker-14": 0.0174,
+        "speaker-15": 0.0058,
+        "speaker-16": 0.0291
+      },
+      "characterErrorRate": 0.0071,
+      "coverage": 100,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 2,
+        "insertions": 12,
+        "referenceWords": 2752,
+        "substitutions": 15
+      },
+      "failedUtterances": 0,
+      "files": [
+        {
+          "bytes": 283641920,
+          "name": "cohere-transcribe-2-nano-q4_k.gguf",
+          "sha256": "8371a9b6f043166d2775094de78bf070f949959abb5739be247c5300b8deb3b6"
+        }
+      ],
+      "id": "cohere-transcribe-2-nano",
+      "latencyMaxMs": 62,
+      "latencyMedianMs": 31,
+      "latencyP90Ms": 46,
+      "licence": "Apache-2.0",
+      "loadSeconds": 0.1,
+      "maker": "Cohere",
+      "missing": [],
+      "mode": "whole utterance",
+      "name": "Cohere Transcribe 2 Nano",
+      "peakMemoryGigabytes": 0.57,
+      "reasons": [
+        {
+          "area": "Accuracy",
+          "points": 60,
+          "score": 100,
+          "weight": 60,
+          "why": "1.1% word errors"
+        },
+        {
+          "area": "Typical wait",
+          "points": 25,
+          "score": 100,
+          "weight": 25,
+          "why": "0.03 s typical wait"
+        },
+        {
+          "area": "Slow wait",
+          "points": 15,
+          "score": 100,
+          "weight": 15,
+          "why": "0.05 s for the slowest 1 in 10"
+        }
+      ],
+      "score": 100,
+      "sizeGigabytes": 0.28,
+      "source": "https://huggingface.co/cstr/cohere-transcribe-2.0-nano-GGUF/resolve/main/cohere-transcribe-2-nano-q4_k.gguf",
+      "strengths": [
+        "1.1% word errors",
+        "0.03 s typical wait"
+      ],
+      "utterancesWithoutText": 0,
+      "weaknesses": [],
+      "withinTarget": 1,
+      "wordErrorRate": 0.0105
     },
     {
       "id": "lfm2.5-audio-1.5b",
@@ -749,6 +831,87 @@
       "characterErrorRate": 0.0076,
       "peakMemoryGigabytes": 0.81,
       "utterancesWithoutText": 0
+    },
+    {
+      "bySpeaker": {
+        "speaker-01": 0.0058,
+        "speaker-02": 0,
+        "speaker-03": 0.0058,
+        "speaker-04": 0.0058,
+        "speaker-05": 0.0058,
+        "speaker-06": 0,
+        "speaker-07": 0.0233,
+        "speaker-08": 0.0116,
+        "speaker-09": 0,
+        "speaker-10": 0.0174,
+        "speaker-11": 0.0291,
+        "speaker-12": 0.0058,
+        "speaker-13": 0,
+        "speaker-14": 0.0058,
+        "speaker-15": 0,
+        "speaker-16": 0.0291
+      },
+      "characterErrorRate": 0.0063,
+      "coverage": 100,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 4,
+        "insertions": 12,
+        "referenceWords": 2752,
+        "substitutions": 9
+      },
+      "failedUtterances": 0,
+      "files": [
+        {
+          "bytes": 1251917792,
+          "name": "cohere-transcribe-2-q4_k.gguf",
+          "sha256": "1d20179c4e6a1025b88be8b688e0fd3889064d81e78ba035c5dc9d1e1a722960"
+        }
+      ],
+      "id": "cohere-transcribe-2",
+      "latencyMaxMs": 189,
+      "latencyMedianMs": 76,
+      "latencyP90Ms": 107,
+      "licence": "Apache-2.0",
+      "loadSeconds": 0.2,
+      "maker": "Cohere",
+      "missing": [],
+      "mode": "whole utterance",
+      "name": "Cohere Transcribe 2",
+      "peakMemoryGigabytes": 1.5,
+      "reasons": [
+        {
+          "area": "Accuracy",
+          "points": 60,
+          "score": 100,
+          "weight": 60,
+          "why": "0.9% word errors"
+        },
+        {
+          "area": "Typical wait",
+          "points": 21.9,
+          "score": 88,
+          "weight": 25,
+          "why": "0.08 s typical wait"
+        },
+        {
+          "area": "Slow wait",
+          "points": 15,
+          "score": 100,
+          "weight": 15,
+          "why": "0.11 s for the slowest 1 in 10"
+        }
+      ],
+      "score": 97,
+      "sizeGigabytes": 1.25,
+      "source": "https://huggingface.co/cstr/cohere-transcribe-2.0-GGUF/resolve/main/cohere-transcribe-2-q4_k.gguf",
+      "strengths": [
+        "0.9% word errors"
+      ],
+      "utterancesWithoutText": 0,
+      "weaknesses": [],
+      "withinTarget": 1,
+      "wordErrorRate": 0.0091
     },
     {
       "id": "parakeet-redux",
@@ -1895,18 +2058,6 @@
       "characterErrorRate": 0.2374,
       "peakMemoryGigabytes": 1.87,
       "utterancesWithoutText": 0
-    },
-    {
-      "error": "/Users/agents/.cache/darkgrade-bench/voicebench/crispasr/crispasr-macos-arm64/crispasr exited with code 1; see /Users/agents/apps/voicebench/work/voicebench/results/raw/cohere-transcribe-2.server.log",
-      "id": "cohere-transcribe-2",
-      "maker": "Cohere",
-      "name": "Cohere Transcribe 2"
-    },
-    {
-      "error": "/Users/agents/.cache/darkgrade-bench/voicebench/crispasr/crispasr-macos-arm64/crispasr exited with code 1; see /Users/agents/apps/voicebench/work/voicebench/results/raw/cohere-transcribe-2-nano.server.log",
-      "id": "cohere-transcribe-2-nano",
-      "maker": "Cohere",
-      "name": "Cohere Transcribe 2 Nano"
     }
   ]
 }
