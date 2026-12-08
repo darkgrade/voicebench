@@ -1,6 +1,6 @@
 {
   "benchmark": "voicebench",
-  "date": "2026-12-07T21:24:35.977Z",
+  "date": "2026-12-08T17:34:20.477Z",
   "engines": {
     "crispasr": "unknown",
     "harness": "bun 1.4.5",
@@ -1329,6 +1329,170 @@
       "utterancesWithoutText": 0
     },
     {
+      "bySpeaker": {
+        "speaker-01": 0.0058,
+        "speaker-02": 0.0058,
+        "speaker-03": 0.0116,
+        "speaker-04": 0.0523,
+        "speaker-05": 0.0465,
+        "speaker-06": 0.0058,
+        "speaker-07": 0.0465,
+        "speaker-08": 0.064,
+        "speaker-09": 0.0174,
+        "speaker-10": 0.0174,
+        "speaker-11": 0.0349,
+        "speaker-12": 0.0058,
+        "speaker-13": 0,
+        "speaker-14": 0.0349,
+        "speaker-15": 0.0407,
+        "speaker-16": 0.0465
+      },
+      "characterErrorRate": 0.0144,
+      "coverage": 100,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 21,
+        "insertions": 11,
+        "referenceWords": 2752,
+        "substitutions": 43
+      },
+      "failedUtterances": 0,
+      "files": [
+        {
+          "bytes": 251674976,
+          "name": "sensevoice-small-q8_0.gguf",
+          "sha256": "6b84003db9da214c129bcdbb1c471d25b211775a905aecb253dd23aebf18b7f4"
+        }
+      ],
+      "id": "sensevoice-small-q8",
+      "latencyMaxMs": 119,
+      "latencyMedianMs": 49,
+      "latencyP90Ms": 53,
+      "licence": "FunASR Model Licence 1.1",
+      "loadSeconds": 0.1,
+      "maker": "Alibaba (FunAudioLLM)",
+      "missing": [],
+      "mode": "whole utterance",
+      "name": "SenseVoice Small (Q8_0)",
+      "peakMemoryGigabytes": 0.55,
+      "reasons": [
+        {
+          "area": "Accuracy",
+          "points": 50.8,
+          "score": 85,
+          "weight": 60,
+          "why": "2.7% word errors"
+        },
+        {
+          "area": "Typical wait",
+          "points": 25,
+          "score": 100,
+          "weight": 25,
+          "why": "0.05 s typical wait"
+        },
+        {
+          "area": "Slow wait",
+          "points": 15,
+          "score": 100,
+          "weight": 15,
+          "why": "0.05 s for the slowest 1 in 10"
+        }
+      ],
+      "score": 91,
+      "sizeGigabytes": 0.25,
+      "source": "https://huggingface.co/cstr/sensevoice-small-GGUF/resolve/main/sensevoice-small-q8_0.gguf",
+      "strengths": [
+        "2.7% word errors",
+        "0.05 s typical wait"
+      ],
+      "utterancesWithoutText": 0,
+      "weaknesses": [],
+      "withinTarget": 1,
+      "wordErrorRate": 0.0273
+    },
+    {
+      "bySpeaker": {
+        "speaker-01": 0.0058,
+        "speaker-02": 0.0058,
+        "speaker-03": 0.0116,
+        "speaker-04": 0.0523,
+        "speaker-05": 0.0465,
+        "speaker-06": 0.0058,
+        "speaker-07": 0.0465,
+        "speaker-08": 0.064,
+        "speaker-09": 0.0174,
+        "speaker-10": 0.0174,
+        "speaker-11": 0.0349,
+        "speaker-12": 0.0058,
+        "speaker-13": 0,
+        "speaker-14": 0.0349,
+        "speaker-15": 0.0407,
+        "speaker-16": 0.0465
+      },
+      "characterErrorRate": 0.0144,
+      "coverage": 100,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 21,
+        "insertions": 11,
+        "referenceWords": 2752,
+        "substitutions": 43
+      },
+      "failedUtterances": 0,
+      "files": [
+        {
+          "bytes": 469402400,
+          "name": "sensevoice-small-f16.gguf",
+          "sha256": "580419d7f7eaea14a6a6b43e5a3d68c7860a32cb972492cf039be796e80f3161"
+        }
+      ],
+      "id": "sensevoice-small-f16",
+      "latencyMaxMs": 121,
+      "latencyMedianMs": 49,
+      "latencyP90Ms": 53,
+      "licence": "FunASR Model Licence 1.1",
+      "loadSeconds": 0.2,
+      "maker": "Alibaba (FunAudioLLM)",
+      "missing": [],
+      "mode": "whole utterance",
+      "name": "SenseVoice Small (F16)",
+      "peakMemoryGigabytes": 0.75,
+      "reasons": [
+        {
+          "area": "Accuracy",
+          "points": 50.8,
+          "score": 85,
+          "weight": 60,
+          "why": "2.7% word errors"
+        },
+        {
+          "area": "Typical wait",
+          "points": 25,
+          "score": 100,
+          "weight": 25,
+          "why": "0.05 s typical wait"
+        },
+        {
+          "area": "Slow wait",
+          "points": 15,
+          "score": 100,
+          "weight": 15,
+          "why": "0.05 s for the slowest 1 in 10"
+        }
+      ],
+      "score": 91,
+      "sizeGigabytes": 0.47,
+      "source": "https://huggingface.co/cstr/sensevoice-small-GGUF/resolve/main/sensevoice-small-f16.gguf",
+      "strengths": [
+        "2.7% word errors",
+        "0.05 s typical wait"
+      ],
+      "utterancesWithoutText": 0,
+      "weaknesses": [],
+      "withinTarget": 1,
+      "wordErrorRate": 0.0273
+    },
+    {
       "id": "canary-qwen-2.5b",
       "mode": "whole utterance",
       "name": "Canary-Qwen 2.5B",
@@ -1408,6 +1572,88 @@
       "characterErrorRate": 0.0092,
       "peakMemoryGigabytes": 4.12,
       "utterancesWithoutText": 4
+    },
+    {
+      "bySpeaker": {
+        "speaker-01": 0.0058,
+        "speaker-02": 0.0058,
+        "speaker-03": 0.0174,
+        "speaker-04": 0.0349,
+        "speaker-05": 0.0174,
+        "speaker-06": 0.0349,
+        "speaker-07": 0.0523,
+        "speaker-08": 0.0465,
+        "speaker-09": 0.0407,
+        "speaker-10": 0.0174,
+        "speaker-11": 0.0581,
+        "speaker-12": 0.0291,
+        "speaker-13": 0.0407,
+        "speaker-14": 0.0291,
+        "speaker-15": 0.0407,
+        "speaker-16": 0.0465
+      },
+      "characterErrorRate": 0.0152,
+      "coverage": 100,
+      "engine": "crispasr",
+      "errors": {
+        "deletions": 28,
+        "insertions": 12,
+        "referenceWords": 2752,
+        "substitutions": 49
+      },
+      "failedUtterances": 0,
+      "files": [
+        {
+          "bytes": 135553632,
+          "name": "sensevoice-small-q4_k.gguf",
+          "sha256": "8a41cfd32e6fd8f5ca330e2425e87bfbed128b42779b40dcc5d100040ec63cc9"
+        }
+      ],
+      "id": "sensevoice-small",
+      "latencyMaxMs": 92,
+      "latencyMedianMs": 49,
+      "latencyP90Ms": 54,
+      "licence": "FunASR Model Licence 1.1",
+      "loadSeconds": 0.2,
+      "maker": "Alibaba (FunAudioLLM)",
+      "missing": [],
+      "mode": "whole utterance",
+      "name": "SenseVoice Small (Q4_K)",
+      "peakMemoryGigabytes": 0.43,
+      "reasons": [
+        {
+          "area": "Accuracy",
+          "points": 45.7,
+          "score": 76,
+          "weight": 60,
+          "why": "3.2% word errors"
+        },
+        {
+          "area": "Typical wait",
+          "points": 25,
+          "score": 100,
+          "weight": 25,
+          "why": "0.05 s typical wait"
+        },
+        {
+          "area": "Slow wait",
+          "points": 15,
+          "score": 100,
+          "weight": 15,
+          "why": "0.05 s for the slowest 1 in 10"
+        }
+      ],
+      "score": 86,
+      "sizeGigabytes": 0.14,
+      "source": "https://huggingface.co/cstr/sensevoice-small-GGUF/resolve/main/sensevoice-small-q4_k.gguf",
+      "strengths": [
+        "3.2% word errors",
+        "0.05 s typical wait"
+      ],
+      "utterancesWithoutText": 0,
+      "weaknesses": [],
+      "withinTarget": 1,
+      "wordErrorRate": 0.0323
     },
     {
       "id": "musci-asr",
