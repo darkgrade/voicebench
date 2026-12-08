@@ -8,6 +8,10 @@ import { BENCH, type ModelSummary } from '@site/data'
 import { type Heard, OUTCOME_COLOR_INDEX, OUTCOME_PALETTE, type Outcome, outcomeAt, shortName, speakerName, spokenAt, summary } from '@site/heard'
 import type { Label, Mark, Scene, Space } from '@site/kit/story'
 
+/** How wide a character of an 11-pixel label is, at most, and the room kept between two labels side by side. */
+const LABEL_CHARACTER_WIDTH = 6.4
+const LABEL_GAP = 8
+
 export const PALETTE = OUTCOME_PALETTE
 const COLOR_INDEX = OUTCOME_COLOR_INDEX
 const OUTCOME_OF_COLOR: Outcome[] = ['right', 'wrong', 'dropped', 'added']
@@ -258,9 +262,15 @@ export function makeLayouts(heard: Heard): Layouts {
         }
         const labels: Label[] = [
             ...rowLabels(space),
-            ...heard.speakers.map((speaker, index): Label => ({ u: (blockLeft(index) + (fit.across * columnPitch) / 2) / space.width, v: 0.012, text: space.wide ? speakerName(speaker.id) : String(index + 1) })),
+            ...heard.speakers.map((speaker, index): Label => ({ u: (blockLeft(index) + (fit.across * columnPitch) / 2) / space.width, v: 0.012, text: speakerLabel(speaker.id, index, fit.across * columnPitch) })),
         ]
         return { x, y, color, bright, radius: Math.max(0.6, (Math.min(fit.size, columnPitch) / 2) * 0.9), shape: 'cell', labels }
+    }
+
+    /** A speaker's column is headed by their name where it fits over the column, and by their number where it does not. */
+    function speakerLabel(id: string, index: number, columnWidth: number): string {
+        const name = speakerName(id)
+        return name.length * LABEL_CHARACTER_WIDTH + LABEL_GAP <= columnWidth ? name : String(index + 1)
     }
 
     function bySpeaker(space: Space): Scene {
@@ -284,7 +294,7 @@ export function makeLayouts(heard: Heard): Layouts {
             return [{ u: left - 0.012, v: down((first + last) / 2), text: space.wide ? `Line ${line + 1}` : String(line + 1), align: 'end' }]
         })
         const labels: Label[] = [
-            ...heard.speakers.map((speaker, index): Label => ({ u: (blockLeft(index) + (modelCount * size) / 2) / space.width, v: 0.015, text: space.wide ? speakerName(speaker.id) : String(index + 1), tone: 'strong' })),
+            ...heard.speakers.map((speaker, index): Label => ({ u: (blockLeft(index) + (modelCount * size) / 2) / space.width, v: 0.015, text: speakerLabel(speaker.id, index, modelCount * size), tone: 'strong' })),
             ...lineLabels,
         ]
         return { x, y, color, bright, radius: Math.max(0.6, (size / 2) * 0.9), shape: 'cell', labels }
