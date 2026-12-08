@@ -110,7 +110,7 @@ export default function FieldView(_: ViewProps) {
         const points = placed.map(point => ({ ...point, px: x(point.x), py: y(point.y), r: radius(point.model.peakMemoryGigabytes ?? 2) }))
         const best = frontier(points.map(point => ({ x: point.px, y: -point.py }))).map(point => ({ x: point.x, y: -point.y }))
         const named = narrow ? points.slice(0, 6) : points
-        const names = fitLabels(named.map(point => ({ x: point.px, y: point.py, clearance: point.r + 5, text: shortName(point.model), id: point.model.id })), size.width - 4, bottom)
+        const names = fitLabels(named.map(point => ({ x: point.px, y: point.py, clearance: point.r + 5, text: shortName(point.model), id: point.model.id })), size.width - 4, bottom, points.map(point => ({ x: point.px, y: point.py, r: point.r * 0.7 })), margin.left, 20)
         const upTicks = up.log ? logTicks(y.domain() as [number, number]) : (y as ReturnType<typeof scaleLinear<number, number>>).ticks(5)
         return { margin, x, y, points, best, names, upTicks, bottom }
     }, [shown, across, up, size])
