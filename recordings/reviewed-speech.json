@@ -58,5 +58,9 @@
     {
         "speaker": "speaker-16",
         "word": "strawberry"
+    },
+    {
+        "speaker": "speaker-12",
+        "word": "for"
     }
 ]
