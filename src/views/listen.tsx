@@ -103,8 +103,9 @@ function Listen({ heard, peaks }: { heard: Heard; peaks: Record<string, number[]
     const exact = heard.runs.filter(bySpeaker => !bySpeaker[speaker].said[line].marks && !bySpeaker[speaker].said[line].ghosts).length
     const script = scriptFor(heard, spoken)
 
+    // The lanes fill what the recording leaves; on a phone on its side that is nothing, so there the whole view scrolls and the lanes follow the recording.
     return (
-        <div className="flex h-full flex-col" style={{ background: INK.background }}>
+        <div className="flex h-full flex-col [@media(max-height:500px)]:overflow-y-auto" style={{ background: INK.background }}>
             <audio {...bind} src={audioPath(track.id)} />
             <div className="flex flex-wrap items-center gap-x-3 gap-y-2 px-4 pt-1 sm:px-8">
                 <Button size="icon" onClick={toggle} aria-label={playing ? 'Pause' : 'Play'}>
@@ -146,7 +147,7 @@ function Listen({ heard, peaks }: { heard: Heard; peaks: Record<string, number[]
                     <p className="font-heading text-base leading-snug font-semibold tracking-tight text-balance sm:text-lg">{script ? `“${script}”` : 'Something outside the script'}</p>
                 </div>
             </div>
-            <div className="min-h-0 flex-1 overflow-y-auto border-t border-white/10">
+            <div className="min-h-0 flex-1 overflow-y-auto border-t border-white/10 [@media(max-height:500px)]:flex-none [@media(max-height:500px)]:overflow-visible">
                 <LaneHeadings />
                 <ol>
                     {heard.models.map((id, index) => {
