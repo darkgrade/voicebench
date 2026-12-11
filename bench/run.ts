@@ -163,7 +163,9 @@ export async function launch(model: VoiceModel, logPath: string): Promise<{ serv
         const file = join(CRISPASR_MODELS, engine.file)
         const server = await startEngine({
             command: CRISPASR_BINARY,
-            arguments: ['--server', '--port', String(port), '--backend', engine.backend, '-m', file, '--auto-download'],
+            // Every recording is English. Without -l, CrispASR runs a Whisper tiny language check before each request for the
+            // backends that cannot detect language themselves, and those models were charged about 14 ms for it.
+            arguments: ['--server', '--port', String(port), '--backend', engine.backend, '-m', file, '-l', 'en', '--auto-download'],
             environment: { CRISPASR_CACHE_DIR: CRISPASR_MODELS },
             port,
             logPath,
