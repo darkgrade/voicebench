@@ -115,6 +115,7 @@ for (const route of server.routes()) {
         `<meta property="og:description" content="${escape(route.description)}" />`,
         `<meta property="og:image" content="${image}" />`,
         `<meta property="og:url" content="${url}" />`,
+        `<meta name="twitter:creator" content="@kevinschaich" />`,
         `<meta name="twitter:card" content="summary_large_image" />`,
         `<script type="application/ld+json">${structuredData(route, url).replace(/</g, '\\u003c')}</script>`,
     ].join('\n        ')

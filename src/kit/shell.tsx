@@ -93,6 +93,10 @@ export function Shell({ bench, tabs, tab, onTab, children }: ShellProps) {
                     <a href={`https://github.com/${bench.repository}`} target="_blank" rel="noopener">
                         code on github
                     </a>
+                    {' · '}
+                    <a href="https://x.com/kevinschaich" target="_blank" rel="noopener">
+                        new models on x
+                    </a>
                 </span>
             </footer>
         </div>
