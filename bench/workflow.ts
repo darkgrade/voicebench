@@ -13,7 +13,7 @@
  */
 import { withGpu } from '@bench/gpu-lock'
 import { MODEL_DIRECTORY, type EngineStats, RAW_DIRECTORY, RESULTS_PATH, type SpeakerResults, type UtteranceResult, assignStreamedWords, engineStats, launch, modelRow, runDetails, runningEngines, slice, streamRecording, transcribe } from '@bench/run'
-import { CRISPASR_MODELS, LLAMA_MODELS, RUNNERS_DIRECTORY, VOICE_MODELS, type VoiceModel, SPEECH_MODELS } from '@bench/models'
+import { CRISPASR_MODELS, CRISPASR_RELEASE, LLAMA_MODELS, RUNNERS_DIRECTORY, VOICE_MODELS, type VoiceModel, SPEECH_MODELS } from '@bench/models'
 import { installModel } from '@bench/setup'
 import { type Recording, ROOT, loadRecordings } from '@bench/recordings'
 import { spawnSync } from 'node:child_process'
@@ -22,7 +22,7 @@ import { join, relative } from 'node:path'
 import { type JsonObject, cache, fileHash, workflows } from 'outpost-workflows'
 
 /** Settings that change what a model hears; part of every transcript's key. */
-const SETTINGS = 'slice:vad-0.5s|reasoning:off|v1'
+const SETTINGS = 'slice:vad-0.5s|reasoning:off|language:en|v1'
 const REPOSITORY = 'darkgrade/voicebench'
 const kept = cache(join(RAW_DIRECTORY, 'cache'))
 
@@ -46,7 +46,9 @@ const modelById = (id: string): VoiceModel => {
 function modelStamp(model: VoiceModel): string {
     const engine = model.engine
     const files = engine.kind === 'crispasr' ? [join(CRISPASR_MODELS, engine.file)] : engine.kind === 'python' ? [join(SPEECH_MODELS, engine.path)] : [join(LLAMA_MODELS, engine.directory, engine.model), join(LLAMA_MODELS, engine.directory, engine.projector)]
-    return files.map(file => (existsSync(file) ? `${file}:${statSync(file).size}:${statSync(file).mtimeMs}` : `${file}:missing`)).join('|')
+    const stamp = files.map(file => (existsSync(file) ? `${file}:${statSync(file).size}:${statSync(file).mtimeMs}` : `${file}:missing`)).join('|')
+    // A new engine release changes the waits, so its transcripts are measured again instead of reused.
+    return engine.kind === 'crispasr' ? `${stamp}|crispasr:${CRISPASR_RELEASE}` : stamp
 }
 
 let recordingsLoaded: Recording[] | null = null
@@ -116,6 +118,9 @@ export async function voicebench() {
                 const last = results.at(-1)!
                 await context.log({ line: results.length, lines: recording.utterances.length, note: last.error ?? `${((last.latencyMs ?? 0) / 1000).toFixed(2)} s: ${last.text.slice(0, 60)}` })
             }
+            // A request that never reached the engine is not a transcript: keeping it would publish the speaker as 100% wrong on every later run.
+            const failed = results.filter(result => result.error)
+            if (failed.length) throw new Error(`${failed.length} of ${results.length} lines failed for ${input.speaker}: ${failed[0].error}`)
             return { results: kept.save(key, results), summary: `${results.length} lines transcribed` }
         },
     })
